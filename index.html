@@ -5,25 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>100 câu trắc nghiệm Địa lí 7</title>
+<title>45 câu trắc nghiệm Địa lí 7</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme: light dark;
-  --bg:#e9eff2; --card:#ffffff; --card2:#eef4f6; --ink:#14272e; --muted:#4f6871;
-  --line:#cddce1; --deep:#0b3542; --deep2:#10505f; --sand:#e0a33c; --sand-soft:#fbf0d8;
-  --accent:#0e6e7e; --accent-soft:#ddefef;
+  --bg:#e8f0ec; --card:#ffffff; --card2:#eef5f1; --ink:#152a24; --muted:#4d665c;
+  --line:#c9dcd2; --deep:#0a3d2e; --deep2:#116149; --sand:#e0a33c; --sand-soft:#fbf0d8;
+  --accent:#0e7a5f; --accent-soft:#ddefe6;
   --ok:#117a4e; --ok-soft:#dcf2e6; --ok-line:#4cae82;
   --bad:#c23131; --bad-soft:#fbe4e4; --bad-line:#e08a8a;
-  --shadow:0 10px 30px rgba(11,53,66,.10);
+  --shadow:0 10px 30px rgba(10,61,46,.10);
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#0a1a20; --card:#12262e; --card2:#17313a; --ink:#e6f0f2; --muted:#9db6bd;
-    --line:#25444e; --deep:#08262f; --deep2:#0d3d49; --sand:#eab355; --sand-soft:#332a14;
-    --accent:#5ec2cf; --accent-soft:#143a42;
+    --bg:#0a1c16; --card:#12291f; --card2:#173529; --ink:#e6f2ec; --muted:#9dbcb0;
+    --line:#25473a; --deep:#07281e; --deep2:#0d4a37; --sand:#eab355; --sand-soft:#332a14;
+    --accent:#5ecfae; --accent-soft:#143a2e;
     --ok:#4cc79a; --ok-soft:#10301f; --ok-line:#2c7a5c;
     --bad:#f08a8a; --bad-soft:#3a1a1a; --bad-line:#8a4040;
     --shadow:0 10px 30px rgba(0,0,0,.35);
@@ -31,324 +31,226 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0; background:var(--bg); color:var(--ink);
+body{margin:0;background:var(--bg);color:var(--ink);
   font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
-  font-size:16px; line-height:1.55;
-  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
-}
-button{font:inherit; cursor:pointer; min-height:44px}
-button:focus-visible{outline:3px solid var(--sand); outline-offset:2px}
-.wrap{max-width:1120px; margin:0 auto; padding:0 20px}
-
-header{background:linear-gradient(135deg,var(--deep) 0%,var(--deep2) 80%); color:#eef6f7; position:relative; overflow:hidden}
-header .grat{position:absolute; inset:-30px -40px auto auto; width:min(560px,80vw); opacity:.55; pointer-events:none}
-.head-in{position:relative; padding-top:30px; padding-bottom:32px}
-.kicker{font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--sand); margin:0 0 8px}
-h1{font-family:"Playfair Display",serif; font-size:clamp(1.9rem,5.2vw,2.9rem); line-height:1.12; margin:0 0 10px; font-weight:800}
-.head-in p.sub{margin:0; max-width:660px; color:#bcd4da; font-size:1rem}
-.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
-.chip{border:1px solid rgba(255,255,255,.28); background:rgba(255,255,255,.08); color:#e2eef0;
-  border-radius:999px; padding:6px 14px; font-size:.86rem; font-weight:600}
+  font-size:16px;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+button{font:inherit;cursor:pointer;min-height:44px}
+button:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}
+header{background:linear-gradient(135deg,var(--deep) 0%,var(--deep2) 85%);color:#eef7f2;position:relative;overflow:hidden}
+header .grat{position:absolute;inset:-40px -50px auto auto;width:min(520px,80vw);opacity:.5;pointer-events:none}
+.head-in{position:relative;padding-top:28px;padding-bottom:30px}
+.kicker{font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin:0 0 8px}
+h1{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,5vw,2.7rem);line-height:1.14;margin:0 0 10px;font-weight:800}
+.head-in p.sub{margin:0;max-width:640px;color:#bcdacd;font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#e2f0e9;
+  border-radius:999px;padding:6px 14px;font-size:.86rem;font-weight:600}
 .chip b{color:var(--sand)}
-
-main{padding:22px 0 56px}
-.panel{background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); padding:18px}
-.panel h2{font-size:.86rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:0 0 12px; font-weight:700}
-
-.modes{display:flex; flex-wrap:wrap; gap:8px}
-.mode-btn{border:1.5px solid var(--line); background:var(--card2); color:var(--ink); border-radius:12px;
-  padding:8px 14px; font-weight:700; font-size:.92rem; line-height:1.25; text-align:left}
-.mode-btn small{display:block; font-weight:600; color:var(--muted); font-size:.78rem}
+main{padding:20px 0 56px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px;margin-bottom:16px}
+.panel h2{font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:700}
+.modes{display:flex;flex-wrap:wrap;gap:8px}
+.mode-btn{border:1.5px solid var(--line);background:var(--card2);color:var(--ink);border-radius:12px;
+  padding:8px 14px;font-weight:700;font-size:.92rem;line-height:1.25;text-align:left}
+.mode-btn small{display:block;font-weight:600;color:var(--muted);font-size:.78rem}
 .mode-btn:hover{border-color:var(--accent)}
-.mode-btn.active{background:var(--deep); border-color:var(--deep); color:#eef6f7}
-.mode-btn.active small{color:#a9c8d0}
-.bai-row{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px; align-items:center}
-.bai-row .lbl{font-size:.84rem; font-weight:700; color:var(--muted); margin-right:2px}
-.bai-btn{border:1.5px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
-  padding:4px 13px; font-weight:700; font-size:.86rem; min-height:38px}
-.bai-btn span{color:var(--muted); font-weight:600}
+.mode-btn.active{background:var(--deep);border-color:var(--deep);color:#eef7f2}
+.mode-btn.active small{color:#a9cfbe}
+.bai-row{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;align-items:center}
+.bai-row .lbl{font-size:.84rem;font-weight:700;color:var(--muted);margin-right:2px}
+.bai-btn{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+  padding:4px 13px;font-weight:700;font-size:.86rem;min-height:38px}
+.bai-btn span{color:var(--muted);font-weight:600}
 .bai-btn:hover{border-color:var(--accent)}
-.bai-btn.active{background:var(--accent); border-color:var(--accent); color:#fff}
-.bai-btn.active span{color:#cfe8ec}
-.shuffle-btn{margin-left:auto; border:1.5px dashed var(--line); background:transparent; color:var(--muted);
-  border-radius:999px; padding:4px 13px; font-weight:700; font-size:.86rem; min-height:38px}
-.shuffle-btn.on{border-style:solid; border-color:var(--sand); color:var(--ink); background:var(--sand-soft)}
-
-.grid{display:grid; grid-template-columns:290px 1fr; gap:20px; align-items:start; margin-top:20px}
-aside{position:sticky; top:16px; display:flex; flex-direction:column; gap:14px}
-.score-row{display:flex; gap:10px}
-.score{flex:1; border-radius:12px; padding:10px 8px; text-align:center; background:var(--card2)}
-.score .n{font-size:1.5rem; font-weight:800; line-height:1.1}
-.score .t{font-size:.78rem; font-weight:600; color:var(--muted)}
-.score.ok .n{color:var(--ok)} .score.bad .n{color:var(--bad)}
-.bar{height:10px; border-radius:99px; background:var(--card2); border:1px solid var(--line); overflow:hidden; margin:14px 0 6px}
-.bar i{display:block; height:100%; width:0; border-radius:99px;
-  background:linear-gradient(90deg,var(--accent),var(--sand)); transition:width .35s ease}
-.bar-label{font-size:.84rem; color:var(--muted); font-weight:600; display:flex; justify-content:space-between}
-details.qnav summary{cursor:pointer; font-weight:700; font-size:.92rem; padding:4px 0; min-height:36px; display:flex; align-items:center}
-.qgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(40px,1fr)); gap:6px; margin-top:10px}
-.qgrid button{min-height:40px; border-radius:9px; border:1.5px solid var(--line); background:var(--card2);
-  color:var(--ink); font-weight:700; font-size:.85rem; padding:0}
-.qgrid button.cur{border-color:var(--sand); box-shadow:0 0 0 2px var(--sand-soft)}
-.qgrid button.ok{background:var(--ok-soft); border-color:var(--ok-line); color:var(--ok)}
-.qgrid button.bad{background:var(--bad-soft); border-color:var(--bad-line); color:var(--bad)}
-
-.qcard{background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:24px}
-.qmeta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px}
-.tag{font-size:.8rem; font-weight:800; letter-spacing:.04em; border-radius:999px; padding:4px 12px;
-  background:var(--accent-soft); color:var(--accent)}
-.tag.chap{background:var(--sand-soft); color:#8a5f10}
-@media (prefers-color-scheme: dark){ .tag.chap{color:var(--sand)} }
-.qcount{margin-left:auto; font-size:.88rem; font-weight:700; color:var(--muted)}
-.qtext{font-size:1.18rem; font-weight:700; line-height:1.45; margin:0 0 18px}
-.opts{display:flex; flex-direction:column; gap:10px}
-.opt{display:flex; gap:13px; align-items:flex-start; text-align:left; width:100%;
-  border:1.5px solid var(--line); background:var(--card); color:var(--ink);
-  border-radius:13px; padding:13px 15px; font-size:1rem; line-height:1.45; min-height:52px}
-.opt .letter{flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center;
-  background:var(--card2); border:1.5px solid var(--line); font-weight:800; font-size:.9rem; margin-top:1px}
-.opt:not(:disabled):hover{border-color:var(--accent); background:var(--card2)}
-.opt:disabled{cursor:default; opacity:1}
-.opt.correct{background:var(--ok-soft); border-color:var(--ok-line)}
-.opt.correct .letter{background:var(--ok); border-color:var(--ok); color:#fff}
-.opt.wrong{background:var(--bad-soft); border-color:var(--bad-line)}
-.opt.wrong .letter{background:var(--bad); border-color:var(--bad); color:#fff}
-.opt.dim{opacity:.55}
-.feedback{margin-top:16px; border-radius:13px; padding:14px 16px; font-size:.96rem; display:none}
+.bai-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.bai-btn.active span{color:#d6efe4}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-weight:700;font-size:.95rem}
+.stats .ok{color:var(--ok)} .stats .bad{color:var(--bad)} .stats .muted{color:var(--muted);font-weight:600}
+.bar{height:10px;background:var(--card2);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--sand));transition:width .35s ease}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none} html{scroll-behavior:auto}}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px 18px}
+.qmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.tag{background:var(--sand-soft);color:var(--ink);border:1px solid var(--sand);border-radius:999px;
+  padding:3px 12px;font-size:.8rem;font-weight:700}
+.tag.cont{background:var(--accent-soft);border-color:var(--accent)}
+.qnum{margin-left:auto;color:var(--muted);font-weight:700;font-size:.9rem}
+.qtext{font-size:1.13rem;font-weight:700;line-height:1.5;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;
+  border:1.5px solid var(--line);background:var(--card2);color:var(--ink);
+  border-radius:12px;padding:12px 14px;font-size:1rem;line-height:1.45}
+.opt .letter{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--accent);
+  color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem;margin-top:1px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default;opacity:1}
+.opt.correct{background:var(--ok-soft);border-color:var(--ok-line)}
+.opt.correct .letter{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad-line)}
+.opt.wrong .letter{background:var(--bad);border-color:var(--bad);color:#fff}
+.feedback{margin-top:16px;border-radius:12px;padding:13px 15px;font-size:.97rem;display:none}
 .feedback.show{display:block}
-.feedback.ok{background:var(--ok-soft); border:1px solid var(--ok-line)}
-.feedback.bad{background:var(--bad-soft); border:1px solid var(--bad-line)}
-.feedback .verdict{font-weight:800; margin:0 0 4px}
-.feedback.ok .verdict{color:var(--ok)} .feedback.bad .verdict{color:var(--bad)}
-.feedback p{margin:0}
-.qnav-btns{display:flex; gap:10px; margin-top:20px; flex-wrap:wrap}
-.btn{border-radius:12px; padding:10px 20px; font-weight:800; font-size:.95rem; border:1.5px solid var(--line);
-  background:var(--card2); color:var(--ink)}
-.btn.primary{background:var(--deep); border-color:var(--deep); color:#eef6f7; margin-left:auto}
-.btn.gold{background:var(--sand); border-color:var(--sand); color:#33240a}
-.btn:disabled{opacity:.45; cursor:default}
-
-.result-score{font-family:"Playfair Display",serif; font-size:clamp(2.2rem,7vw,3.4rem); font-weight:800; line-height:1.05; margin:6px 0 4px}
-.result-sub{color:var(--muted); font-weight:600; margin:0 0 18px}
-.wrong-item{border:1px solid var(--line); border-radius:13px; padding:15px 17px; margin-top:12px; background:var(--card2)}
-.wrong-item .wq{font-weight:700; margin:6px 0 8px; line-height:1.45}
-.wrong-item p{margin:3px 0; font-size:.95rem}
-.wrong-item .your{color:var(--bad); font-weight:600}
-.wrong-item .right{color:var(--ok); font-weight:700}
-.wrong-item .why{color:var(--muted)}
-footer{margin-top:34px; color:var(--muted); font-size:.88rem; text-align:center}
-
-@media (max-width:840px){
-  .grid{grid-template-columns:1fr}
-  aside{position:static; order:2}
-  .qcard{padding:19px 16px}
-  .qtext{font-size:1.08rem}
-  .shuffle-btn{margin-left:0}
-  .btn.primary{margin-left:0; flex:1}
-  .qnav-btns .btn{flex:1}
-}
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto} .bar i{transition:none}
+.feedback.ok{background:var(--ok-soft);border:1px solid var(--ok-line)}
+.feedback.bad{background:var(--bad-soft);border:1px solid var(--bad-line)}
+.feedback b.head{display:block;margin-bottom:4px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{border-radius:12px;padding:10px 20px;font-weight:800;font-size:.97rem;border:1.5px solid var(--deep);
+  background:var(--deep);color:#eef7f2}
+.btn:hover{background:var(--deep2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:default}
+.result{text-align:center;padding:8px 4px 2px}
+.result .big{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:800;line-height:1.1;margin:6px 0}
+.result p{color:var(--muted);margin:4px 0 14px}
+.wrong-list{text-align:left;margin-top:18px}
+.wrong-list h3{margin:0 0 10px;font-size:1rem}
+.wrong-item{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:var(--card2)}
+.wrong-item .wq{font-weight:700;margin:0 0 6px}
+.wrong-item p{margin:2px 0;font-size:.94rem}
+.wrong-item .yours{color:var(--bad);font-weight:600}
+.wrong-item .right{color:var(--ok);font-weight:700}
+.wrong-item .exp{color:var(--muted)}
+footer{color:var(--muted);font-size:.88rem;text-align:center;padding:0 18px 34px}
+@media (max-width:560px){
+  .wrap{padding:0 12px}
+  .qtext{font-size:1.05rem}
+  .mode-btn{flex:1 1 42%}
+  .nav .btn{flex:1 1 auto}
 }
 </style>
 </head>
 <body>
-
 <header>
-  <svg class="grat" viewBox="0 0 560 220" fill="none" aria-hidden="true">
-    <g stroke="#5ec2cf" stroke-width="1.2" opacity=".65">
-      <ellipse cx="420" cy="70" rx="190" ry="150"/>
-      <ellipse cx="420" cy="70" rx="130" ry="150"/>
-      <ellipse cx="420" cy="70" rx="65" ry="150"/>
-      <path d="M230 70 H610"/><path d="M248 10 Q420 45 592 10"/><path d="M248 130 Q420 95 592 130"/>
-      <path d="M420 -80 V220"/>
-    </g>
-    <g fill="#e0a33c">
-      <circle cx="360" cy="38" r="5"/><circle cx="470" cy="80" r="5"/><circle cx="405" cy="140" r="5"/>
-    </g>
-    <path d="M360 38 Q420 30 470 80 Q450 125 405 140" stroke="#e0a33c" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <svg class="grat" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+    <circle cx="200" cy="200" r="180" stroke="#ffffff" stroke-opacity=".35"/>
+    <ellipse cx="200" cy="200" rx="180" ry="70" stroke="#ffffff" stroke-opacity=".3"/>
+    <ellipse cx="200" cy="200" rx="180" ry="130" stroke="#ffffff" stroke-opacity=".22"/>
+    <ellipse cx="200" cy="200" rx="70" ry="180" stroke="#ffffff" stroke-opacity=".3"/>
+    <ellipse cx="200" cy="200" rx="130" ry="180" stroke="#ffffff" stroke-opacity=".22"/>
+    <line x1="20" y1="200" x2="380" y2="200" stroke="#e0a33c" stroke-opacity=".7"/>
   </svg>
   <div class="wrap head-in">
-    <p class="kicker">Địa lí 7 · Ôn tập cuối kỳ I</p>
-    <h1>100 câu trắc nghiệm kiến thức trọng tâm</h1>
-    <p class="sub">Toàn bộ phần Địa lí Bài 1 đến Bài 9 trong sách Lịch sử và Địa lí 7 (Kết nối tri thức): châu Âu, châu Á và châu Phi, với số liệu đúng như trong sách. Bấm chọn đáp án để xem ngay đúng hay sai kèm lời giải thích.</p>
+    <p class="kicker">Ôn tập cuối học kì I · Lịch sử và Địa lí 7</p>
+    <h1>45 câu trắc nghiệm Địa lí 7</h1>
+    <p class="sub">Câu hỏi mới về châu Âu, châu Á và châu Phi (Bài 1–9), không trùng với bộ 100 câu trước. Bấm vào đáp án để xem đúng – sai và lời giải thích ngay.</p>
     <div class="chips">
-      <span class="chip">Châu Âu · Bài 1–4 · <b>42 câu</b></span>
-      <span class="chip">Châu Á · Bài 5–8 · <b>46 câu</b></span>
-      <span class="chip">Châu Phi · Bài 9 · <b>12 câu</b></span>
+      <span class="chip"><b>15</b> câu châu Âu</span>
+      <span class="chip"><b>15</b> câu châu Á</span>
+      <span class="chip"><b>15</b> câu châu Phi</span>
+      <span class="chip">Bài <b>1–9</b></span>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="panel" aria-label="Chọn phần ôn tập">
-    <h2>Chọn phần muốn ôn</h2>
-    <div class="modes" id="modeRow"></div>
-    <div class="bai-row" id="baiRow"><span class="lbl">Hoặc riêng từng bài:</span></div>
-  </div>
+  <section class="panel" aria-label="Chọn phần ôn tập">
+    <h2>Chọn phần ôn tập</h2>
+    <div class="modes" id="modes"></div>
+    <div class="bai-row" id="baiRow"><span class="lbl">Theo bài:</span></div>
+  </section>
 
-  <div class="grid">
-    <aside>
-      <div class="panel" aria-label="Tiến độ làm bài">
-        <h2 id="roundLabel">Lượt làm bài</h2>
-        <div class="score-row">
-          <div class="score ok"><div class="n" id="nOk">0</div><div class="t">Câu đúng</div></div>
-          <div class="score bad"><div class="n" id="nBad">0</div><div class="t">Câu sai</div></div>
-          <div class="score"><div class="n" id="nLeft">100</div><div class="t">Chưa làm</div></div>
-        </div>
-        <div class="bar" role="progressbar" aria-label="Tiến độ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barBox"><i id="barFill"></i></div>
-        <div class="bar-label"><span id="barText">Đã làm 0/100 câu</span><span id="barPct">0%</span></div>
-      </div>
-      <div class="panel">
-        <details class="qnav" id="qnavDetails">
-          <summary>Danh sách câu hỏi</summary>
-          <div class="qgrid" id="qGrid"></div>
-        </details>
-      </div>
-    </aside>
+  <section class="panel" aria-label="Tiến độ và điểm">
+    <div class="stats">
+      <span id="statLabel">Cả bộ 45 câu</span>
+      <span class="ok" id="statOk">Đúng: 0</span>
+      <span class="bad" id="statBad">Sai: 0</span>
+      <span class="muted" id="statDone">Đã làm: 0/45</span>
+    </div>
+    <div class="bar" role="progressbar" aria-label="Tiến độ làm bài" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barWrap"><i id="barFill"></i></div>
+  </section>
 
-    <section id="stage" aria-live="polite"></section>
-  </div>
-  <footer>Nội dung và số liệu theo SGK Lịch sử và Địa lí 7 (Kết nối tri thức), phần Địa lí Bài 1–9. Bài 8 là bài thực hành nên chỉ hỏi cách làm báo cáo, không hỏi số GDP cụ thể vì sách không cho.</footer>
+  <section class="qcard" id="quizCard" aria-live="polite"></section>
 </main>
 
-<script>
-var DATA = [{"id": 1, "bai": 1, "q": "Châu Âu nằm ở bộ phận nào của lục địa Á – Âu và ngăn cách với châu Á bởi dãy núi nào?", "opts": ["Phía đông, ngăn cách bởi dãy An-pơ", "Phía tây, ngăn cách bởi dãy U-ran", "Phía nam, ngăn cách bởi dãy Ban-căng", "Phía bắc, ngăn cách bởi dãy Các-pát"], "key": 1, "exp": "Châu Âu là bộ phận phía tây của lục địa Á – Âu, ranh giới với châu Á là dãy U-ran."}, {"id": 2, "bai": 1, "q": "Phần đất liền của châu Âu kéo dài trong khoảng vĩ độ nào và chủ yếu thuộc đới khí hậu nào?", "opts": ["Khoảng 36°B – 71°B, chủ yếu đới ôn hoà", "Khoảng 10°B – 45°B, chủ yếu đới nóng", "Khoảng 5°N – 35°B, chủ yếu đới nóng", "Khoảng 55°B – 85°B, chủ yếu đới lạnh"], "key": 0, "exp": "Châu Âu nằm khoảng 36°B – 71°B nên phần lớn lãnh thổ thuộc đới ôn hoà."}, {"id": 3, "bai": 1, "q": "Diện tích châu Âu và vị trí của nó so với các châu lục khác là", "opts": ["Khoảng 30,3 triệu km², lớn thứ ba thế giới", "Trên 10 triệu km², chỉ lớn hơn châu Đại Dương", "Khoảng 44,4 triệu km², rộng nhất thế giới", "Khoảng 20 triệu km², lớn thứ tư thế giới"], "key": 1, "exp": "Châu Âu rộng trên 10 triệu km², nhỏ gần nhất thế giới, chỉ lớn hơn châu Đại Dương."}, {"id": 4, "bai": 1, "q": "Đặc điểm nổi bật của đường bờ biển châu Âu là", "opts": ["Ít bị chia cắt, rất ít vịnh, bán đảo và đảo", "Thẳng và đều, hầu như không có biển ăn sâu", "Chỉ chia cắt ở phía nam, phía bắc liền khối", "Bị cắt xẻ mạnh, tạo nhiều bán đảo, biển và vịnh"], "key": 3, "exp": "Bờ biển châu Âu cắt xẻ mạnh nên có nhiều bán đảo, biển và vịnh ăn sâu vào đất liền."}, {"id": 5, "bai": 1, "q": "Dạng địa hình nào chiếm khoảng 2/3 diện tích châu Âu?", "opts": ["Núi trẻ, như An-pơ, Các-pát, Ban-căng ở phía nam", "Núi già, như Xcan-đi-na-vi, U-ran và các dãy trung tâm", "Đồng bằng, như Bắc Âu, Đông Âu, trung và hạ lưu Đa-nuýp", "Cao nguyên, xen kẽ với các bồn địa rộng ở trung tâm"], "key": 2, "exp": "Đồng bằng chiếm khoảng 2/3 diện tích châu Âu; núi già ở phía bắc, trung tâm, phía đông, núi trẻ ở phía nam."}, {"id": 6, "bai": 1, "q": "Dãy núi nào cao và đồ sộ nhất châu Âu, với nhiều đỉnh cao trên 4000 m?", "opts": ["Dãy Các-pát ở phía đông nam", "Dãy U-ran ở phía đông", "Dãy An-pơ ở phía nam", "Dãy Xcan-đi-na-vi ở phía bắc"], "key": 2, "exp": "An-pơ là dãy núi trẻ cao, đồ sộ nhất châu Âu. U-ran và Xcan-đi-na-vi là núi già, thấp và trung bình."}, {"id": 7, "bai": 1, "q": "Khí hậu châu Âu phân hoá theo những hướng nào?", "opts": ["Từ đông sang tây và đối xứng qua đường xích đạo", "Chỉ từ bắc xuống nam, không đổi theo kinh độ", "Chỉ theo độ cao, càng lên cao càng nóng ẩm", "Từ bắc xuống nam, từ tây sang đông và theo độ cao"], "key": 3, "exp": "Khí hậu châu Âu phân hoá bắc – nam, tây – đông và theo độ cao; phía bắc có khí hậu cực và cận cực lạnh, mưa dưới 500 mm."}, {"id": 8, "bai": 1, "q": "Kiểu khí hậu ôn đới hải dương ở phía tây châu Âu có đặc điểm nào?", "opts": ["Đông ấm, hạ mát, mưa 800 – 1000 mm trở lên", "Lạnh quanh năm, mưa dưới 500 mm, nhiều tuyết", "Đông lạnh khô, hạ nóng ẩm, mưa khoảng 500 mm", "Hạ nóng khô, đông ấm, mưa 500 – 700 mm"], "key": 0, "exp": "Gần biển phía tây là ôn đới hải dương. Sâu trong lục địa là ôn đới lục địa: đông lạnh khô, hạ nóng ẩm, mưa khoảng 500 mm."}, {"id": 9, "bai": 1, "q": "Khu vực Nam Âu ven Địa Trung Hải có kiểu khí hậu cận nhiệt với đặc điểm", "opts": ["Nóng ẩm quanh năm, lượng mưa trên 2000 mm", "Mùa hạ mát, mưa nhiều; mùa đông lạnh và khô", "Mùa đông rất lạnh, mùa hạ nóng, mưa rất ít", "Mùa hạ nóng, khô; mùa đông ấm, mưa 500 – 700 mm"], "key": 3, "exp": "Khí hậu cận nhiệt địa trung hải: hạ nóng khô, đông ấm và có mưa, lượng mưa 500 – 700 mm."}, {"id": 10, "bai": 1, "q": "Sông dài nhất châu Âu là sông nào và đổ vào đâu?", "opts": ["Sông Đa-nuýp dài 2850 km, đổ vào Biển Đen", "Sông Von-ga dài 3690 km, đổ vào hồ Ca-xpi", "Sông Von-ga dài 2850 km, đổ vào Biển Đen", "Sông Rai-nơ dài 1320 km, đổ vào Biển Bắc"], "key": 1, "exp": "Von-ga dài 3690 km là sông dài nhất châu Âu, đổ vào hồ Ca-xpi."}, {"id": 11, "bai": 1, "q": "Nhận xét nào đúng về sông ngòi châu Âu?", "opts": ["Rai-nơ dài thứ hai, đổ Biển Đen; ít kênh đào nhân tạo", "Đa-nuýp dài thứ hai, đổ Biển Đen; kênh đào rất phát triển", "Đa-nuýp dài nhất, đổ Biển Bắc; sông đóng băng quanh năm", "Sông ngòi kém phát triển, phần lớn cạn vào mùa hạ"], "key": 1, "exp": "Đa-nuýp dài 2850 km, dài thứ hai, đổ vào Biển Đen; Rai-nơ dài 1320 km đổ Biển Bắc. Mạng lưới kênh đào châu Âu phát triển."}, {"id": 12, "bai": 1, "q": "Ở phía đông nam châu Âu, cảnh quan và đất điển hình là", "opts": ["Rêu và địa y trên đất đài nguyên", "Rừng lá rộng trên đất rừng nâu", "Rừng lá kim trên đất pốt dôn", "Thảo nguyên trên đất đen"], "key": 3, "exp": "Đới ôn hoà chiếm phần lớn châu Âu: phía bắc rừng lá kim đất pốt dôn, phía tây rừng lá rộng, đông nam thảo nguyên đất đen, phía nam rừng và cây bụi lá cứng."}, {"id": 13, "bai": 2, "q": "Năm 2020, dân số châu Âu khoảng bao nhiêu và đứng thứ mấy thế giới?", "opts": ["Khoảng 747 triệu người, đứng thứ tư thế giới", "Khoảng 1300 triệu người, đứng thứ hai thế giới", "Khoảng 447 triệu người, đứng thứ năm thế giới", "Khoảng 4641 triệu người, đứng thứ nhất thế giới"], "key": 0, "exp": "Năm 2020 châu Âu có khoảng 747 triệu người, đông thứ tư thế giới. 447 triệu là dân số riêng của Liên minh châu Âu."}, {"id": 14, "bai": 2, "q": "Cơ cấu dân số theo tuổi của châu Âu năm 2020 cho thấy điều gì?", "opts": ["Dân số rất trẻ: nhóm 0 – 14 tuổi chiếm trên một nửa", "Dân số già: 0 – 14 tuổi chiếm 16,1%, từ 65 tuổi trở lên 19,1%", "Dân số cân bằng: hai nhóm tuổi đều khoảng 25%", "Dân số trẻ: 0 – 14 tuổi chiếm 35%, từ 65 tuổi trở lên 5%"], "key": 1, "exp": "Tỉ lệ trẻ em thấp hơn tỉ lệ người cao tuổi cho thấy cơ cấu dân số châu Âu đang già."}, {"id": 15, "bai": 2, "q": "Khó khăn lớn nhất do cơ cấu dân số già gây ra cho châu Âu là", "opts": ["Dân số tăng quá nhanh, quá tải hạ tầng", "Thiếu trường học cho trẻ em ở các đô thị", "Thừa lao động, tỉ lệ thất nghiệp rất cao", "Thiếu nguồn lao động cho sản xuất và dịch vụ"], "key": 3, "exp": "Ít trẻ em, nhiều người cao tuổi khiến châu Âu thiếu lao động."}, {"id": 16, "bai": 2, "q": "Biện pháp nào được các nước châu Âu dùng để khắc phục tình trạng thiếu lao động?", "opts": ["Thu hút lao động nước ngoài, khuyến khích sinh con, kéo dài tuổi lao động", "Hạn chế người nhập cư, giảm tuổi nghỉ hưu, khuyến khích gia đình sinh ít con", "Tăng tuổi đi học, hạn chế phụ nữ đi làm, giảm nhập cư", "Chuyển nhà máy ra nước ngoài, giảm giờ làm, đóng cửa dịch vụ"], "key": 0, "exp": "Châu Âu thu hút lao động từ bên ngoài, khuyến khích sinh và kéo dài tuổi lao động."}, {"id": 17, "bai": 2, "q": "Năm 2020, nữ giới chiếm tỉ lệ nào trong dân số châu Âu?", "opts": ["51,7%, tức trên một nửa dân số", "48,3%, tức dưới một nửa dân số", "60,2%, cao hơn nam giới rất nhiều", "45,5%, thấp hơn nam giới khá nhiều"], "key": 0, "exp": "Nữ chiếm 51,7% dân số châu Âu năm 2020."}, {"id": 18, "bai": 2, "q": "Trình độ học vấn của dân cư châu Âu thể hiện qua số liệu nào?", "opts": ["Số năm đi học bình quân đạt 5,5 năm", "Số năm đi học bình quân đạt 11,8 năm", "Phần lớn lao động chưa qua đào tạo nghề", "Chỉ một nửa dân số biết chữ và viết"], "key": 1, "exp": "Châu Âu có trình độ học vấn cao, bình quân mỗi người đi học 11,8 năm."}, {"id": 19, "bai": 2, "q": "Tỉ lệ dân thành thị của châu Âu năm 2020 vào khoảng", "opts": ["51,1%, ngang mức trung bình của châu Á", "95%, hầu như không còn dân nông thôn", "35%, phần lớn dân cư sống ở nông thôn", "75%, thuộc mức đô thị hoá cao của thế giới"], "key": 3, "exp": "Khoảng 75% dân châu Âu sống ở đô thị năm 2020. 51,1% là tỉ lệ của châu Á."}, {"id": 20, "bai": 2, "q": "Dải đô thị lớn, liên tục nổi tiếng của châu Âu kéo dài từ đâu đến đâu?", "opts": ["Từ Biển Bắc đến hồ Ca-xpi", "Từ An-pơ đến dãy U-ran", "Từ Brúc-xen đến Mát-xcơ-va", "Từ Li-vơ-pun đến Côn"], "key": 3, "exp": "Các đô thị châu Âu nối nhau thành dải đô thị lớn từ Li-vơ-pun đến Côn."}, {"id": 21, "bai": 2, "q": "Xu hướng mới trong đô thị hoá ở châu Âu là", "opts": ["Xây dựng đô thị mới ở vùng cực phía bắc", "Hình thành các đô thị vệ tinh quanh đô thị lớn", "Các đô thị lớn bị thu hẹp, dân về nông thôn", "Dân cư dồn hết vào trung tâm thành phố cũ"], "key": 1, "exp": "Quanh các đô thị lớn châu Âu xuất hiện nhiều đô thị vệ tinh, giúp giảm sức ép cho trung tâm."}, {"id": 22, "bai": 2, "q": "Về di cư quốc tế, châu Âu có đặc điểm nào?", "opts": ["Chỉ nhận lao động từ các nước trong châu Âu", "Tiếp nhận nhiều người nhập cư, khoảng 82 triệu người năm 2019", "Rất ít người nhập cư vì thiếu việc làm và nhà ở", "Chủ yếu xuất cư, khoảng 82 triệu người rời đi năm 2019"], "key": 1, "exp": "Năm 2019 châu Âu tiếp nhận khoảng 82 triệu người di cư quốc tế, một phần để bổ sung lao động."}, {"id": 23, "bai": 3, "q": "Nguyên nhân chính gây ô nhiễm không khí ở châu Âu là", "opts": ["Núi lửa phun trào và động đất ở phía nam", "Cháy rừng tự nhiên và bão cát từ hoang mạc", "Sản xuất công nghiệp, tiêu thụ năng lượng và vận tải", "Chăn nuôi gia súc và đốt rơm rạ trên đồng ruộng"], "key": 2, "exp": "Công nghiệp, tiêu thụ năng lượng và giao thông vận tải là nguồn phát thải chính ở châu Âu."}, {"id": 24, "bai": 3, "q": "Biện pháp nào giúp châu Âu giảm ô nhiễm không khí?", "opts": ["Kiểm soát khí thải, đánh thuế các-bon, dùng công nghệ xanh", "Di dời nhà máy lên núi cao, xa khu dân cư", "Khuyến khích mỗi gia đình dùng nhiều ô tô riêng", "Tăng sản lượng than đá, mở rộng nhà máy nhiệt điện"], "key": 0, "exp": "Châu Âu kiểm soát khí thải, áp thuế các-bon và đầu tư công nghệ xanh."}, {"id": 25, "bai": 3, "q": "Để giảm khí thải từ giao thông, châu Âu khuyến khích người dân", "opts": ["Đi giao thông công cộng, đi xe đạp và đi bộ", "Hạn chế đi lại, làm việc và học tập tại nhà", "Đi ô tô cá nhân nhưng chọn xe có động cơ lớn", "Đi máy bay cho mọi quãng đường ngắn trong nước"], "key": 0, "exp": "Giao thông công cộng, xe đạp và đi bộ giúp giảm khí thải trong các đô thị châu Âu."}, {"id": 26, "bai": 3, "q": "Hướng đi của châu Âu trong sản xuất năng lượng là", "opts": ["Đóng cửa các nhà máy điện gió và điện mặt trời", "Phát triển năng lượng tái tạo, giảm nhiên liệu hoá thạch", "Tăng khai thác than và dầu mỏ ở Biển Bắc", "Nhập khẩu thêm khí đốt cho nhà máy nhiệt điện"], "key": 1, "exp": "Năng lượng tái tạo được đẩy mạnh để giảm ô nhiễm và khí nhà kính."}, {"id": 27, "bai": 3, "q": "Châu Âu bảo vệ môi trường nước bằng những cách nào?", "opts": ["Cấm hoàn toàn sản xuất nông nghiệp ven sông", "Kiểm soát rác thải, hoá chất nông nghiệp và xử lí nước thải", "Xả nước thải ra biển xa bờ, tăng phân bón hoá học", "Đắp đập ngăn mọi dòng sông, không cho chảy ra biển"], "key": 1, "exp": "Kiểm soát nguồn thải, xử lí nước thải và kiểm soát ô nhiễm từ kinh tế biển là các biện pháp chính."}, {"id": 28, "bai": 3, "q": "Ô nhiễm biển ở châu Âu chủ yếu đến từ", "opts": ["Mưa a-xít rơi trực tiếp xuống mặt biển", "Dòng biển nóng đưa sinh vật lạ từ xích đạo", "Băng tan ở phía bắc mang theo muối khoáng", "Hoạt động kinh tế biển và nước thải chưa xử lí"], "key": 3, "exp": "Vận tải biển, khai thác dầu khí và nước thải là nguồn ô nhiễm biển cần kiểm soát."}, {"id": 29, "bai": 3, "q": "Chiến lược đa dạng sinh học của EU đặt mục tiêu nào cho vùng biển?", "opts": ["Ít nhất 5% khu vực tiếp giáp biển được bảo vệ đặc biệt", "Chỉ bảo vệ các bãi biển du lịch nổi tiếng", "Toàn bộ vùng biển cấm đánh bắt và vận tải", "Ít nhất 30% khu vực tiếp giáp biển được bảo vệ đặc biệt"], "key": 3, "exp": "EU đặt mục tiêu ít nhất 30% khu vực tiếp giáp biển nằm trong chế độ bảo vệ đặc biệt."}, {"id": 30, "bai": 3, "q": "Để bảo vệ đa dạng sinh học trên đất liền, châu Âu chú trọng", "opts": ["Chặt rừng già, trồng cây công nghiệp ngắn ngày", "Đưa thú hoang về nuôi trong các vườn thú đô thị", "Quản lí và khai thác rừng theo hướng bền vững", "Mở rộng đất nông nghiệp vào các khu bảo tồn"], "key": 2, "exp": "Rừng được quản lí bền vững vừa cho gỗ, vừa giữ nơi sống cho sinh vật."}, {"id": 31, "bai": 3, "q": "Biểu hiện của biến đổi khí hậu ở châu Âu là", "opts": ["Mưa giảm ở mọi nơi, toàn châu lục thành hoang mạc", "Lũ lụt ở Nam Âu; nắng nóng, cháy rừng ở Bắc Âu", "Nắng nóng, cháy rừng ở Nam Âu; lũ lụt ở Tây và Trung Âu", "Băng hà mở rộng xuống phía nam, sông đóng băng dài"], "key": 2, "exp": "Nam Âu chịu nắng nóng và cháy rừng, còn Tây và Trung Âu thường gặp lũ lụt."}, {"id": 32, "bai": 3, "q": "Mục tiêu ứng phó biến đổi khí hậu của châu Âu đến năm 2030 là", "opts": ["Giảm 55% lượng khí nhà kính phát thải", "Tăng 55% diện tích rừng trồng mới mỗi năm", "Giảm 10% lượng khí nhà kính phát thải", "Giữ nguyên lượng khí nhà kính như hiện nay"], "key": 0, "exp": "Trồng và bảo vệ rừng, hạn chế nhiên liệu hoá thạch hướng tới mục tiêu giảm 55% khí nhà kính vào năm 2030."}, {"id": 33, "bai": 4, "q": "Tiền thân của Liên minh châu Âu (EU) là tổ chức nào, ra đời năm nào?", "opts": ["Cộng đồng Kinh tế châu Âu, năm 1957", "Hội đồng Kinh tế Á – Âu, năm 1975", "Cộng đồng Than Thép châu Âu, năm 2020", "Liên minh Tiền tệ châu Âu, năm 1993"], "key": 0, "exp": "EU phát triển từ Cộng đồng Kinh tế châu Âu thành lập năm 1957."}, {"id": 34, "bai": 4, "q": "Liên minh châu Âu chính thức thành lập vào thời gian nào?", "opts": ["Ngày 1 tháng 1 năm 1957", "Ngày 1 tháng 11 năm 2020", "Ngày 1 tháng 11 năm 1993", "Ngày 25 tháng 3 năm 2004"], "key": 2, "exp": "EU chính thức thành lập ngày 1/11/1993."}, {"id": 35, "bai": 4, "q": "Năm 2020, EU gồm bao nhiêu nước thành viên với khoảng bao nhiêu dân?", "opts": ["40 nước thành viên, khoảng 600 triệu dân", "15 nước thành viên, khoảng 300 triệu dân", "27 nước thành viên, khoảng 447 triệu dân", "28 nước thành viên, khoảng 747 triệu dân"], "key": 2, "exp": "Sau khi Anh rời đi, EU còn 27 nước với khoảng 447 triệu dân năm 2020."}, {"id": 36, "bai": 4, "q": "Trụ sở chính của Liên minh châu Âu đặt tại đâu?", "opts": ["Brúc-xen, thủ đô của Bỉ", "Pa-ri, thủ đô của Pháp", "Béc-lin, thủ đô của Đức", "Luân Đôn, thủ đô của Anh"], "key": 0, "exp": "Trụ sở EU đặt tại Brúc-xen (Bỉ)."}, {"id": 37, "bai": 4, "q": "Mục tiêu kinh tế lớn nhất của EU là gì?", "opts": ["Xây dựng một thị trường kinh tế duy nhất, dùng đồng Ơ-rô", "Thống nhất quân đội và chính phủ của các nước", "Chỉ hợp tác về nông nghiệp và đánh bắt cá", "Mỗi nước giữ thị trường riêng và tiền tệ riêng"], "key": 0, "exp": "EU hướng tới thị trường chung duy nhất với đồng tiền chung là Ơ-rô."}, {"id": 38, "bai": 4, "q": "Sự kiện nào năm 2020 làm số nước thành viên EU giảm đi?", "opts": ["Đức và Pháp tách ra lập liên minh riêng", "Anh chính thức rời khỏi Liên minh châu Âu", "Bỉ chuyển trụ sở EU sang một nước khác", "Năm nước Đông Âu bị khai trừ khỏi EU"], "key": 1, "exp": "Anh rời EU năm 2020, để lại 27 nước thành viên."}, {"id": 39, "bai": 4, "q": "Vị thế thương mại của EU trên thế giới thể hiện ở chỗ", "opts": ["Chỉ buôn bán nội bộ, ít trao đổi với bên ngoài", "Đứng sau châu Phi về trao đổi hàng hoá, dịch vụ", "Khoảng 10% xuất khẩu thế giới, không có nước G7 nào", "Hơn 31% xuất khẩu thế giới năm 2020, có 3 trong 7 nước G7"], "key": 3, "exp": "EU là trung tâm trao đổi hàng hoá và dịch vụ lớn nhất thế giới, chiếm hơn 31% xuất khẩu năm 2020."}, {"id": 40, "bai": 4, "q": "EU là đối tác thương mại hàng đầu của bao nhiêu nước?", "opts": ["80 nước, trong đó có Việt Nam", "27 nước, chỉ gồm các nước thành viên", "15 nước, chủ yếu ở phía tây châu Âu", "180 nước, tức gần như toàn bộ thế giới"], "key": 0, "exp": "EU là đối tác thương mại hàng đầu của 80 nước, gồm cả Việt Nam, đồng thời là trung tâm tài chính lớn."}, {"id": 41, "bai": 4, "q": "Năm 2020, GDP của EU và GDP bình quân đầu người lần lượt là", "opts": ["15 276 tỉ USD và 3 411 USD mỗi người", "1 527 tỉ USD và 3 411 USD mỗi người", "15 276 tỉ USD và 34 115 USD mỗi người", "30 000 tỉ USD và 90 000 USD mỗi người"], "key": 2, "exp": "GDP EU năm 2020 đạt 15 276 tỉ USD, bình quân 34 115 USD một người."}, {"id": 42, "bai": 4, "q": "Trong công nghiệp hàng không, EU nổi tiếng vì", "opts": ["Xuất khẩu máy bay sang châu Phi là chính", "Sản xuất khoảng một nửa số máy bay của thế giới, như E-bớt", "Chỉ sửa chữa máy bay, không tự chế tạo được", "Sản xuất gần như toàn bộ máy bay quân sự thế giới"], "key": 1, "exp": "Hãng E-bớt giúp EU sản xuất khoảng một nửa số máy bay trên thế giới."}, {"id": 43, "bai": 5, "q": "Châu Á có diện tích khoảng bao nhiêu và đứng thứ mấy thế giới?", "opts": ["Khoảng 44,4 triệu km² kể cả đảo, rộng nhất thế giới", "Khoảng 10 triệu km² kể cả đảo, chỉ hơn châu Đại Dương", "Khoảng 20 triệu km² kể cả đảo, lớn thứ tư thế giới", "Khoảng 30,3 triệu km² kể cả đảo, lớn thứ ba thế giới"], "key": 0, "exp": "Châu Á rộng khoảng 44,4 triệu km² kể cả các đảo, là châu lục rộng nhất thế giới."}, {"id": 44, "bai": 5, "q": "Châu Á tiếp giáp với bao nhiêu châu lục và bao nhiêu đại dương?", "opts": ["Ba châu lục và hai đại dương", "Hai châu lục và ba đại dương", "Bốn châu lục và ba đại dương", "Một châu lục và bốn đại dương"], "key": 1, "exp": "Châu Á giáp châu Âu, châu Phi và ba đại dương: Bắc Băng Dương, Thái Bình Dương, Ấn Độ Dương."}, {"id": 45, "bai": 5, "q": "Kích thước của châu Á theo hai chiều bắc – nam và đông – tây là", "opts": ["Bắc – nam khoảng 12 000 km, đông – tây khoảng 4000 km", "Bắc – nam khoảng 8500 km, đông – tây khoảng 9200 km", "Bắc – nam khoảng 5000 km, đông – tây khoảng 6000 km", "Bắc – nam khoảng 9200 km, đông – tây khoảng 8500 km"], "key": 1, "exp": "Châu Á có hình khối lớn: dài khoảng 8500 km bắc – nam và 9200 km đông – tây."}, {"id": 46, "bai": 5, "q": "Đảo lớn nhất của châu Á là đảo nào?", "opts": ["Đảo Ca-li-man-tan", "Đảo Xu-ma-tơ-ra phía tây", "Đảo Hô-cai-đô", "Đảo Ma-đa-ga-xca"], "key": 0, "exp": "Ca-li-man-tan là đảo lớn nhất châu Á. Ma-đa-ga-xca là đảo lớn nhất châu Phi."}, {"id": 47, "bai": 5, "q": "Địa hình ở trung tâm châu Á có đặc điểm nào?", "opts": ["Nhiều dãy núi cao, đồ sộ như Thiên Sơn, Côn Luân, Hi-ma-lay-a", "Cao nguyên thấp xen kẽ các bồn địa chứa hồ", "Đồng bằng rộng, thấp và bằng phẳng kéo dài từ tây sang đông", "Núi già thấp, tròn, bị bào mòn mạnh"], "key": 0, "exp": "Trung tâm châu Á là vùng núi cao đồ sộ, địa hình toàn châu đa dạng và bị chia cắt mạnh."}, {"id": 48, "bai": 5, "q": "Phía bắc châu Á chủ yếu là dạng địa hình nào?", "opts": ["Hoang mạc cát và bồn địa khô", "Đồng bằng và cao nguyên thấp", "Núi trẻ cao xen kẽ sơn nguyên", "Dãy núi lửa và hải đảo vòng cung"], "key": 1, "exp": "Bắc châu Á gồm các đồng bằng và cao nguyên thấp rộng lớn."}, {"id": 49, "bai": 5, "q": "Địa hình phía đông châu Á thay đổi theo hướng nào?", "opts": ["Cao dần từ trung tâm ra phía biển", "Bằng phẳng hoàn toàn, không thay đổi", "Cao ở giữa, thấp ở cả hai phía bắc nam", "Thấp dần từ trung tâm ra phía biển"], "key": 3, "exp": "Từ vùng núi trung tâm, địa hình Đông Á thấp dần về phía biển."}, {"id": 50, "bai": 5, "q": "Phía nam và tây nam châu Á có địa hình như thế nào?", "opts": ["Núi già thấp nối liền thành một khối", "Chỉ có đồng bằng phù sa rộng và thấp", "Núi trẻ, sơn nguyên và đồng bằng xen kẽ nhau", "Chỉ có cao nguyên băng giá quanh năm"], "key": 2, "exp": "Nam và tây nam châu Á là nơi núi trẻ, sơn nguyên và đồng bằng nằm xen kẽ."}, {"id": 51, "bai": 5, "q": "Khoáng sản của châu Á có đặc điểm nổi bật là", "opts": ["Chỉ tập trung ở các đảo phía đông", "Nghèo nàn, chủ yếu phải nhập khẩu từ châu Phi", "Chỉ có dầu mỏ, hầu như không có kim loại", "Phong phú: dầu mỏ, than đá, sắt, crôm, đồng, thiếc"], "key": 3, "exp": "Châu Á giàu dầu mỏ, than đá, sắt, crôm, đồng, thiếc và nhiều khoáng sản khác."}, {"id": 52, "bai": 5, "q": "Khí hậu gió mùa ở châu Á phân bố chủ yếu ở đâu?", "opts": ["Bắc Á, Trung Á và Tây Á", "Chỉ ở các đảo trên Thái Bình Dương", "Đông Á, Nam Á và Đông Nam Á", "Vùng nội địa và phía tây nam"], "key": 2, "exp": "Gió mùa chi phối Đông, Nam và Đông Nam Á, những vùng ven biển phía đông và phía nam."}, {"id": 53, "bai": 5, "q": "Đặc điểm của khí hậu gió mùa châu Á là", "opts": ["Khô nóng quanh năm, mưa 200 – 500 mm, hầu như không có bão", "Đông ấm, mưa nhiều; hạ nóng và khô hạn", "Lạnh quanh năm, mưa chủ yếu là tuyết", "Đông lạnh, khô; hạ nóng, ẩm, mưa nhiều, thường có bão"], "key": 3, "exp": "Gió mùa mùa đông thổi từ lục địa ra nên lạnh khô, mùa hạ thổi từ biển vào nên nóng ẩm, mưa nhiều và hay có bão."}, {"id": 54, "bai": 5, "q": "Kiểu khí hậu chiếm diện tích lớn nhất châu Á là", "opts": ["Khí hậu lục địa ở nội địa và Tây Á, mưa 200 – 500 mm", "Khí hậu gió mùa ở Đông và Đông Nam Á, mưa nhiều mùa hạ", "Khí hậu xích đạo ở các đảo phía nam", "Khí hậu cực ở ven Bắc Băng Dương"], "key": 0, "exp": "Khí hậu lục địa khô, mưa 200 – 500 mm, chiếm diện tích lớn nhất châu Á."}, {"id": 55, "bai": 5, "q": "Sông ngòi ở Bắc Á có chế độ nước như thế nào?", "opts": ["Khô cạn phần lớn năm, chỉ có nước khi mưa lớn", "Lũ trùng với mùa mưa mùa hạ, cạn vào mùa đông", "Đóng băng vào mùa đông, lũ vào mùa xuân khi băng tan", "Nước đầy quanh năm vì mưa đều mọi tháng"], "key": 2, "exp": "Mùa đông lạnh làm sông Bắc Á đóng băng; xuân sang băng tan gây lũ."}, {"id": 56, "bai": 5, "q": "Sông ở Đông Á, Đông Nam Á và Nam Á thường có lũ vào lúc nào?", "opts": ["Quanh năm như nhau, không có mùa lũ rõ rệt", "Vào mùa mưa, trùng với mùa gió mùa mùa hạ", "Vào mùa đông, khi gió từ lục địa thổi ra biển", "Vào mùa xuân, khi băng tuyết tan ở thượng nguồn"], "key": 1, "exp": "Lũ của sông vùng gió mùa trùng với mùa mưa mùa hạ."}, {"id": 57, "bai": 5, "q": "Nhận xét nào đúng về sông và hồ ở Tây Á, Trung Á?", "opts": ["Không có hồ lớn nào, chỉ có suối nhỏ mùa mưa", "Sông đóng băng suốt mùa đông như ở Bắc Á", "Sông kém phát triển; có các hồ lớn như Ca-xpi, A-ran", "Sông dày đặc, nhiều nước quanh năm như Đông Nam Á"], "key": 2, "exp": "Khô hạn làm sông Tây và Trung Á kém phát triển. Châu Á có các hồ nổi tiếng Ca-xpi, Bai-can, A-ran."}, {"id": 58, "bai": 5, "q": "Châu Á có mấy đới thiên nhiên và đới nóng có cảnh quan gì?", "opts": ["Hai đới ôn hoà và nóng; đới nóng chỉ có hoang mạc", "Ba đới lạnh, ôn hoà, nóng; đới nóng có rừng lá kim", "Ba đới lạnh, ôn hoà, nóng; đới nóng có rừng mưa và rừng gió mùa", "Bốn đới đối xứng qua xích đạo; đới nóng có xa van, hoang mạc"], "key": 2, "exp": "Châu Á trải qua đới lạnh, ôn hoà và nóng. Đới nóng có rừng mưa nhiệt đới và rừng nhiệt đới gió mùa."}, {"id": 59, "bai": 6, "q": "Dân số châu Á có vị trí như thế nào trên thế giới?", "opts": ["Đông thứ hai, khoảng một phần ba dân số toàn cầu", "Đông nhất thế giới, hơn một nửa dân số toàn cầu", "Đông thứ tư, khoảng 747 triệu người", "Ít hơn châu Phi nhưng nhiều hơn châu Âu"], "key": 1, "exp": "Hơn một nửa loài người sống ở châu Á."}, {"id": 60, "bai": 6, "q": "Năm 2020, dân số và mật độ dân số châu Á (không tính Nga) là", "opts": ["4641,1 triệu người, mật độ 150 người/km²", "747 triệu người, mật độ 75 người/km²", "1300 triệu người, mật độ 150 người/km²", "4641,1 triệu người, mật độ 45 người/km²"], "key": 0, "exp": "Năm 2020 châu Á có 4641,1 triệu người (không tính Nga), mật độ 150 người/km²."}, {"id": 61, "bai": 6, "q": "Tỉ lệ tăng dân số tự nhiên của châu Á giai đoạn 2015 – 2020 là", "opts": ["1,95% mỗi năm", "0,1% mỗi năm", "0,95% mỗi năm", "2,5% mỗi năm"], "key": 2, "exp": "Dân số châu Á vẫn tăng nhưng chậm lại, còn 0,95% một năm giai đoạn 2015 – 2020."}, {"id": 62, "bai": 6, "q": "Cơ cấu dân số theo tuổi của châu Á hiện nay là", "opts": ["Rất già; người từ 65 tuổi trở lên chiếm 19,1%", "Tuổi lao động chỉ chiếm khoảng 40% dân số", "Rất trẻ; trẻ em chiếm trên một nửa dân số", "Còn trẻ nhưng đang già hoá; tuổi lao động chiếm 67,7%"], "key": 3, "exp": "Châu Á có cơ cấu trẻ đang già hoá, nhóm tuổi lao động chiếm 67,7% nên nguồn lao động dồi dào."}, {"id": 63, "bai": 6, "q": "Ba chủng tộc chính sinh sống ở châu Á là", "opts": ["Môn-gô-lô-it, Nê-grô-it và Ơ-rô-pê-ô-it", "Chỉ có Môn-gô-lô-it trên toàn châu lục", "Ô-xtra-lô-it, Nê-grô-it và người lai", "Môn-gô-lô-it, Ơ-rô-pê-ô-it và Ô-xtra-lô-it"], "key": 3, "exp": "Châu Á có ba chủng tộc lớn: Môn-gô-lô-it, Ơ-rô-pê-ô-it và Ô-xtra-lô-it."}, {"id": 64, "bai": 6, "q": "Hai tôn giáo lớn nào ra đời ở Ấn Độ?", "opts": ["Ấn Độ giáo và Phật giáo, Phật giáo từ thế kỉ VI trước Công nguyên", "Ấn Độ giáo và Ki-tô giáo, đều đầu Công nguyên", "Phật giáo và Hồi giáo, đều từ thế kỉ VII", "Hồi giáo và Ki-tô giáo, đều ở lưu vực sông Hằng thế kỉ VII"], "key": 0, "exp": "Ấn Độ là nơi ra đời của Ấn Độ giáo và Phật giáo (thế kỉ VI trước Công nguyên)."}, {"id": 65, "bai": 6, "q": "Ki-tô giáo và Hồi giáo ra đời ở đâu, khi nào?", "opts": ["Ki-tô giáo thế kỉ VII ở A-rập Xê-út; Hồi giáo đầu Công nguyên ở Pa-le-xtin", "Ki-tô giáo ở châu Âu; Hồi giáo ở Bắc Phi vào thế kỉ X", "Ki-tô giáo đầu Công nguyên ở Pa-le-xtin; Hồi giáo thế kỉ VII ở A-rập Xê-út", "Cả hai đều ra đời ở Ấn Độ vào thế kỉ VI trước Công nguyên"], "key": 2, "exp": "Cả bốn tôn giáo lớn của thế giới đều ra đời ở châu Á, gồm Ki-tô giáo và Hồi giáo ở Tây Á."}, {"id": 66, "bai": 6, "q": "Dân cư châu Á tập trung đông nhất ở những khu vực nào?", "opts": ["Ven Bắc Băng Dương và cao nguyên Tây Tạng", "Nam Á, Đông Nam Á và phía đông của Đông Á", "Vùng núi trung tâm và các hoang mạc", "Bắc Á, Trung Á và nội địa Tây Á"], "key": 1, "exp": "Đồng bằng ven biển phía đông và phía nam, nơi khí hậu gió mùa thuận lợi, là nơi dân đông nhất."}, {"id": 67, "bai": 6, "q": "Vì sao Bắc Á, Trung Á và phần lớn Tây Á thưa dân?", "opts": ["Mưa quá nhiều, rừng rậm khó khai phá", "Khí hậu lạnh hoặc khô hạn khắc nghiệt, ít đất canh tác", "Địa hình đồng bằng thấp, thường xuyên bị ngập lụt", "Động đất và núi lửa xảy ra liên tục quanh năm"], "key": 1, "exp": "Lạnh giá ở phía bắc và khô hạn ở nội địa, phía tây làm những vùng này thưa dân."}, {"id": 68, "bai": 6, "q": "Tỉ lệ dân thành thị của châu Á năm 2020 là", "opts": ["75%, ngang với châu Âu", "90%, cao nhất thế giới", "35%, còn rất thấp", "51,1%, đang tăng nhanh"], "key": 3, "exp": "Năm 2020 hơn một nửa dân châu Á, 51,1%, sống ở đô thị."}, {"id": 69, "bai": 6, "q": "Đô thị châu Á có quy mô như thế nào so với thế giới?", "opts": ["Chỉ 3 trong 34 đô thị trên 10 triệu dân nằm ở châu Á", "Cả 34 đô thị trên 10 triệu dân đều ở châu Á", "21 trong 34 đô thị trên 10 triệu dân của thế giới nằm ở châu Á", "Châu Á chưa có đô thị nào trên 10 triệu dân"], "key": 2, "exp": "Châu Á có 21/34 siêu đô thị trên 10 triệu dân của thế giới."}, {"id": 70, "bai": 6, "q": "Đô thị đông dân nhất châu Á là", "opts": ["Mum-bai của Ấn Độ, khoảng 12 triệu người", "Bắc Kinh của Trung Quốc, khoảng 20 triệu người", "Tô-ky-ô của Nhật Bản, khoảng 37,4 triệu người", "Gia-các-ta của In-đô-nê-xi-a, khoảng 15 triệu người"], "key": 2, "exp": "Tô-ky-ô đông nhất châu Á với khoảng 37,4 triệu người."}, {"id": 71, "bai": 7, "q": "Châu Á gồm bao nhiêu quốc gia, vùng lãnh thổ và chia thành mấy khu vực?", "opts": ["49 quốc gia và vùng lãnh thổ, sáu khu vực", "27 quốc gia và vùng lãnh thổ, bốn khu vực", "54 quốc gia và vùng lãnh thổ, năm khu vực", "49 quốc gia và vùng lãnh thổ, ba khu vực"], "key": 0, "exp": "Châu Á có 49 quốc gia và vùng lãnh thổ, chia thành Bắc, Trung, Tây, Nam, Đông và Đông Nam Á."}, {"id": 72, "bai": 7, "q": "Bắc Á, tức phần Xi-bia của Nga, có tự nhiên như thế nào?", "opts": ["Nóng ẩm quanh năm, rừng mưa rậm, sông Mê Công, sông Hồng", "Gió mùa rõ rệt, đồng bằng lúa nước, sông Hằng", "Lạnh khắc nghiệt, rừng lá kim rộng, sông Ô-bi, I-ê-nít-xây, Lê-na", "Khô nóng, hoang mạc cát, sông Ti-grơ và Ô-phrát"], "key": 2, "exp": "Xi-bia lạnh khắc nghiệt, có rừng lá kim và các sông lớn Ô-bi, I-ê-nít-xây, Lê-na chảy ra Bắc Băng Dương."}, {"id": 73, "bai": 7, "q": "Khu vực duy nhất của châu Á không giáp đại dương nào là", "opts": ["Bắc Á, giáp Bắc Băng Dương ở phía bắc", "Nam Á, mưa trên 11000 mm ở sườn núi", "Tây Á, mưa chỉ 200 – 300 mm một năm", "Trung Á, mưa chỉ 300 – 400 mm một năm"], "key": 3, "exp": "Trung Á nằm sâu trong nội địa, không giáp đại dương, khí hậu khô với mưa 300 – 400 mm."}, {"id": 74, "bai": 7, "q": "Hai sông lớn của Trung Á đổ vào hồ A-ran là", "opts": ["Xưa Đa-ri-a và A-mu Đa-ri-a", "Ấn và Bra-ma-pút", "Ti-grơ và Ô-phrát", "Ô-bi và I-ê-nít-xây"], "key": 0, "exp": "Xưa Đa-ri-a và A-mu Đa-ri-a là nguồn nước chính của Trung Á, nơi có thảo nguyên, bán hoang mạc và hoang mạc."}, {"id": 75, "bai": 7, "q": "Tây Á nổi tiếng thế giới về tài nguyên nào?", "opts": ["Rừng lá kim và gỗ xuất khẩu nhiều nhất", "Hơn một nửa trữ lượng dầu mỏ của thế giới", "Trữ lượng than đá và sắt lớn nhất thế giới", "Đồng bằng lúa nước cho sản lượng gạo cao nhất"], "key": 1, "exp": "A-rập Xê-út, I-rắc, Cô-oét, UAE, Ca-ta giúp Tây Á giữ hơn một nửa trữ lượng dầu mỏ thế giới."}, {"id": 76, "bai": 7, "q": "Khí hậu và sông ngòi của Tây Á có đặc điểm", "opts": ["Khô, nóng, mưa 200 – 300 mm; sông Ti-grơ, Ô-phrát quan trọng nhất", "Nóng ẩm, mưa trên 2000 mm; sông Mê Công quan trọng nhất", "Gió mùa, bão thường xuyên; sông Trường Giang quan trọng nhất", "Lạnh, mưa tuyết nhiều; sông Lê-na, Ô-bi quan trọng nhất"], "key": 0, "exp": "Tây Á khô nóng, hai sông Ti-grơ và Ô-phrát nuôi vùng đồng bằng Lưỡng Hà."}, {"id": 77, "bai": 7, "q": "Nam Á rộng khoảng bao nhiêu và địa hình sắp xếp ra sao?", "opts": ["Khoảng 11,5 triệu km²; đồng bằng rộng ở bắc, núi cao ở nam", "Khoảng 7 triệu km²; Hi-ma-lay-a ở bắc, đồng bằng Ấn – Hằng ở giữa", "Khoảng 4,5 triệu km²; bán đảo và quần đảo xen kẽ", "Khoảng 7 triệu km²; hoang mạc ở giữa, núi bao quanh"], "key": 1, "exp": "Nam Á khoảng 7 triệu km², phía bắc là Hi-ma-lay-a, giữa là đồng bằng Ấn – Hằng."}, {"id": 78, "bai": 7, "q": "Khí hậu và các sông lớn của Nam Á là", "opts": ["Xích đạo nóng ẩm; sông Mê Nam, I-ra-oa-đi", "Ôn đới lục địa; sông Hoàng Hà, Trường Giang", "Lục địa khô; sông Xưa Đa-ri-a, A-mu Đa-ri-a", "Nhiệt đới gió mùa; sông Ấn, Hằng, Bra-ma-pút"], "key": 3, "exp": "Gió mùa mang mưa lớn cho Nam Á, nuôi các sông Ấn, Hằng, Bra-ma-pút."}, {"id": 79, "bai": 7, "q": "Nơi mưa nhiều nhất thế giới nằm ở đâu, lượng mưa bao nhiêu?", "opts": ["Đồng bằng Ấn – Hằng, khoảng 2000 mm một năm", "Ven biển Đông Á, khoảng 1500 mm một năm", "Quần đảo Mã Lai, hơn 5000 mm một năm", "Sườn nam dãy Hi-ma-lay-a, hơn 11000 mm một năm"], "key": 3, "exp": "Gió mùa mùa hạ gặp sườn nam Hi-ma-lay-a trút xuống hơn 11000 mm mưa một năm."}, {"id": 80, "bai": 7, "q": "Đông Á rộng khoảng bao nhiêu và có những sông lớn nào?", "opts": ["Khoảng 11,5 triệu km²; sông Trường Giang, Hoàng Hà", "Khoảng 4,5 triệu km²; sông Mê Công, sông Hồng", "Khoảng 7 triệu km²; sông Ấn, Hằng", "Khoảng 11,5 triệu km²; sông Ô-bi, Lê-na"], "key": 0, "exp": "Đông Á khoảng 11,5 triệu km², hai sông lớn nhất là Trường Giang và Hoàng Hà."}, {"id": 81, "bai": 7, "q": "Vùng hải đảo phía đông Đông Á thường chịu thiên tai nào?", "opts": ["Cháy rừng và nắng nóng cực đoan", "Bão cát và hạn hán kéo dài", "Lũ băng tan vào mùa xuân", "Núi lửa phun, động đất và sóng thần"], "key": 3, "exp": "Nằm nơi các mảng kiến tạo gặp nhau, hải đảo Đông Á nhiều núi lửa, động đất, sóng thần."}, {"id": 82, "bai": 7, "q": "Đông Nam Á rộng khoảng bao nhiêu, gồm hai bộ phận nào?", "opts": ["Khoảng 4,5 triệu km²; bán đảo Trung Ấn và quần đảo Mã Lai", "Khoảng 4,5 triệu km²; bán đảo A-rập và vịnh Péc-xích", "Khoảng 7 triệu km²; bán đảo Ấn Độ và đảo Xri Lan-ca", "Khoảng 11,5 triệu km²; đất liền và hải đảo Nhật Bản"], "key": 0, "exp": "Đông Nam Á khoảng 4,5 triệu km² gồm bán đảo Trung Ấn và quần đảo Mã Lai."}, {"id": 83, "bai": 7, "q": "Khí hậu và sông ngòi của Đông Nam Á có đặc điểm", "opts": ["Lục địa khô hạn quanh năm; sông kém phát triển, ít nước, nhiều hoang mạc", "Ôn đới hải dương; sông Rai-nơ, Đa-nuýp", "Cận nhiệt địa trung hải; sông Ti-grơ, Ô-phrát", "Nhiệt đới gió mùa và xích đạo; sông Mê Công, Mê Nam, I-ra-oa-đi, Hồng"], "key": 3, "exp": "Nóng ẩm, mưa nhiều giúp Đông Nam Á có mạng lưới sông dày, lớn nhất là Mê Công."}, {"id": 84, "bai": 7, "q": "Nước nào ở Đông Nam Á có khoảng 150 núi lửa đang hoạt động?", "opts": ["Mi-an-ma", "In-đô-nê-xi-a", "Việt Nam", "Thái Lan"], "key": 1, "exp": "Quần đảo In-đô-nê-xi-a có khoảng 150 núi lửa hoạt động, nhiều nhất khu vực."}, {"id": 85, "bai": 8, "q": "Bài thực hành yêu cầu chọn một nước châu Á để viết báo cáo phát triển kinh tế. Sách gợi ý những nước nào?", "opts": ["Việt Nam, Thái Lan, Lào hoặc Cam-pu-chia", "Nga, Mông Cổ, Nê-pan hoặc Bu-tan", "Ấn Độ, Pa-ki-xtan, Băng-la-đét hoặc Xri Lan-ca", "Trung Quốc, Nhật Bản, Hàn Quốc hoặc Xin-ga-po"], "key": 3, "exp": "Bốn ví dụ sách nêu là Trung Quốc, Nhật Bản, Hàn Quốc và Xin-ga-po."}, {"id": 86, "bai": 8, "q": "Phần hiện trạng kinh tế trong báo cáo cần trình bày những nội dung nào?", "opts": ["Lịch sử lập quốc và các triều đại phong kiến", "Địa hình, khí hậu, sông ngòi và khoáng sản", "GDP, GDP bình quân đầu người, xuất khẩu và ngành nổi bật", "Diện tích, dân số, thủ đô và ngôn ngữ chính thức"], "key": 2, "exp": "Hiện trạng được thể hiện qua GDP, GDP một người, xuất khẩu và các ngành kinh tế nổi bật."}, {"id": 87, "bai": 8, "q": "Nhóm nguyên nhân tự nhiên và con người giúp kinh tế một nước châu Á phát triển gồm", "opts": ["Ít tài nguyên nên không phải khai thác, chế biến", "Khí hậu lạnh giá kéo dài và địa hình núi cao hiểm trở, khó đi lại", "Vị trí, tài nguyên thuận lợi và nguồn lao động dồi dào, có tay nghề", "Diện tích rất rộng và dân số thật đông là đủ"], "key": 2, "exp": "Điều kiện tự nhiên, tài nguyên và lao động là nền tảng, nhưng chưa đủ nếu thiếu chính sách đúng."}, {"id": 88, "bai": 8, "q": "Nguyên nhân nào quyết định bước phát triển nhanh của các nước ví dụ trong bài?", "opts": ["Chính sách đúng đắn, khoa học kĩ thuật và hội nhập toàn cầu hoá", "Khai thác cạn kiệt tài nguyên để xuất khẩu thô", "Đóng cửa thị trường trong nước, tự sản xuất mọi mặt hàng cần thiết", "Dựa hoàn toàn vào viện trợ của nước ngoài"], "key": 0, "exp": "Chính sách, khoa học kĩ thuật và tận dụng toàn cầu hoá là chìa khoá phát triển của các nước này."}, {"id": 89, "bai": 9, "q": "Châu Phi có diện tích khoảng bao nhiêu, lớn thứ mấy thế giới?", "opts": ["Khoảng 10 triệu km², chỉ lớn hơn châu Đại Dương", "Khoảng 44,4 triệu km², rộng nhất thế giới", "Khoảng 20 triệu km², lớn thứ tư thế giới", "Khoảng 30,3 triệu km², lớn thứ ba sau châu Á và châu Mỹ"], "key": 3, "exp": "Châu Phi khoảng 30,3 triệu km², lớn thứ ba thế giới."}, {"id": 90, "bai": 9, "q": "Vị trí của châu Phi so với đường xích đạo và bờ biển của nó là", "opts": ["Nằm hoàn toàn ở bán cầu bắc; bờ biển cắt xẻ rất mạnh, nhiều vịnh", "Nằm quanh vòng cực; bờ biển nhiều vịnh hẹp sâu", "Xích đạo đi qua phía nam; nhiều bán đảo và biển ăn sâu", "Xích đạo đi qua gần chính giữa; bờ biển ít chia cắt, ít vịnh, đảo"], "key": 3, "exp": "Xích đạo qua gần giữa châu Phi. Bờ biển ít chia cắt nên ít vịnh, bán đảo và đảo, khác hẳn châu Âu."}, {"id": 91, "bai": 9, "q": "Châu Phi tiếp giáp với biển và đại dương nào ở phía bắc và phía đông?", "opts": ["Bắc là Bắc Băng Dương; đông là Thái Bình Dương, đông bắc có Biển Đen", "Bắc là Biển Đen; đông là Đại Tây Dương", "Bắc là Địa Trung Hải; đông là Ấn Độ Dương, đông bắc có Biển Đỏ", "Bắc là Địa Trung Hải; đông là Thái Bình Dương"], "key": 2, "exp": "Phía tây châu Phi là Đại Tây Dương, đông bắc có Biển Đỏ và kênh đào Xuy-ê nối sang Địa Trung Hải."}, {"id": 92, "bai": 9, "q": "Đảo lớn nhất của châu Phi là", "opts": ["Xu-ma-tơ-ra ở phía tây", "Xri Lan-ca ở phía nam", "Ma-đa-ga-xca ở phía đông nam", "Ca-li-man-tan ở phía đông nam"], "key": 2, "exp": "Ma-đa-ga-xca là đảo lớn nhất châu Phi. Ca-li-man-tan thuộc châu Á."}, {"id": 93, "bai": 9, "q": "Địa hình châu Phi được ví như thế nào?", "opts": ["Một đồng bằng thấp rộng lớn, cao trung bình chỉ khoảng 50 m", "Một khối cao nguyên khổng lồ, cao trung bình khoảng 750 m", "Vùng núi trẻ cao trên 4000 m chiếm phần lớn", "Chuỗi đảo núi lửa vòng cung ven đại dương"], "key": 1, "exp": "Châu Phi là khối cao nguyên khổng lồ khoảng 750 m, với sơn nguyên xen bồn địa."}, {"id": 94, "bai": 9, "q": "Đỉnh núi cao nhất châu Phi và địa hình phía đông của châu lục là", "opts": ["Hi-ma-lay-a cao 8848 m; phía đông thấp dần ra biển", "Ki-li-man-gia-rô cao 5895 m; phía đông bằng phẳng hoàn toàn, thấp dần ra phía biển", "Ki-li-man-gia-rô cao 5895 m; phía đông nâng mạnh, nhiều thung lũng, hồ dài hẹp", "An-pơ cao trên 4000 m; phía đông là đồng bằng thấp"], "key": 2, "exp": "Ki-li-man-gia-rô 5895 m là đỉnh cao nhất châu Phi. Phía đông được nâng mạnh, có các thung lũng và hồ đứt gãy dài hẹp."}, {"id": 95, "bai": 9, "q": "Khoáng sản châu Phi có đặc điểm phân bố như thế nào?", "opts": ["Giàu đồng, vàng, kim cương, dầu mỏ, phốt-pho-rít; chủ yếu ở bắc và nam", "Nghèo khoáng sản, chỉ có ít dầu mỏ nằm ở vùng xích đạo ẩm ướt", "Chủ yếu than đá và sắt tập trung ở trung tâm", "Chỉ có kim cương, nằm rải rác ven biển phía tây"], "key": 0, "exp": "Khoáng sản châu Phi rất giàu, còn có u-ra-ni-um, tập trung chủ yếu ở phía bắc và phía nam."}, {"id": 96, "bai": 9, "q": "Khí hậu châu Phi có đặc điểm chung nào?", "opts": ["Ẩm, mát, nhiệt độ trung bình năm dưới 10°C, ba đới lạnh ôn nóng", "Khô, nóng, nhiệt độ trung bình năm trên 20°C, bốn đới đối xứng qua xích đạo", "Gió mùa rõ rệt như châu Á, đông lạnh khô, hạ nóng ẩm, nhiều bão lớn", "Lạnh quanh năm ở trung tâm, nóng dần ra ven biển"], "key": 1, "exp": "Bốn đới khí hậu châu Phi gồm xích đạo, cận xích đạo, nhiệt đới, cận nhiệt, đối xứng nhau qua xích đạo."}, {"id": 97, "bai": 9, "q": "Sông Nin có kỉ lục và đường chảy đặc biệt nào?", "opts": ["Dài 6695 km, chảy quanh năm trong rừng xích đạo", "Dài 2850 km, dài thứ hai châu Phi, đổ vào Ấn Độ Dương", "Dài 6695 km, dài nhất thế giới, chảy qua hoang mạc Xa-ha-ra", "Dài 3690 km, dài nhất châu Âu, đổ vào hồ Ca-xpi"], "key": 2, "exp": "Nin dài 6695 km là sông dài nhất thế giới, đoạn hạ lưu chảy qua Xa-ha-ra khô hạn."}, {"id": 98, "bai": 9, "q": "Sông ngòi châu Phi có giá trị kinh tế lớn về mặt nào?", "opts": ["Nước đầy quanh năm, không cần xây hồ chứa", "Nhiều thác ghềnh nên trữ năng thuỷ điện rất lớn", "Đóng băng mùa đông, dùng làm đường giao thông", "Chảy êm đềm nên tàu biển vào sâu tận trung tâm"], "key": 1, "exp": "Địa hình cao nguyên làm sông châu Phi nhiều thác ghềnh, giàu thuỷ điện. Các hồ Tan-ga-ni-ca, Tuốc-ca-na hình thành từ đứt gãy."}, {"id": 99, "bai": 9, "q": "Cảnh quan tự nhiên châu Phi sắp xếp từ xích đạo ra hai phía như thế nào?", "opts": ["Rừng lá kim, thảo nguyên, rồi rừng lá rộng ven biển", "Xa van ở xích đạo, rừng rậm ở vùng cận nhiệt", "Hoang mạc ở xích đạo, rừng rậm xanh ở hai đầu bắc và nam châu lục", "Rừng rậm xích đạo, xa van, hoang mạc, rồi rừng và cây bụi lá cứng"], "key": 3, "exp": "Cảnh quan đối xứng qua xích đạo: rừng rậm bồn địa Công-gô, xa van nhiều thú ăn cỏ và ăn thịt, hoang mạc Xa-ha-ra và Ca-la-ha-ri, ven biển bắc nam là rừng, cây bụi lá cứng."}, {"id": 100, "bai": 9, "q": "Vấn đề môi trường cấp thiết ở châu Phi và cách ứng phó là", "opts": ["Băng tan làm nước biển dâng; xây đê bao quanh châu lục", "Động đất và sóng thần thường xuyên; di dời dân vào nội địa", "Mất rừng, hoang mạc hoá, săn bắt thú hoang; lập khu bảo tồn, kiểm soát", "Ô nhiễm không khí đô thị là chính; đánh thuế các-bon như các nước châu Âu"], "key": 2, "exp": "Săn bắt lấy ngà voi, sừng tê giác đang đe doạ thú hoang. Châu Phi lập khu bảo tồn, kiểm soát buôn bán và tuyên truyền bảo vệ thiên nhiên."}];
-var BAI_TEN = {
-  1:"Bài 1 · Vị trí, đặc điểm tự nhiên châu Âu",
-  2:"Bài 2 · Đặc điểm dân cư châu Âu",
-  3:"Bài 3 · Bảo vệ môi trường châu Âu",
-  4:"Bài 4 · Liên minh châu Âu",
-  5:"Bài 5 · Vị trí, đặc điểm tự nhiên châu Á",
-  6:"Bài 6 · Đặc điểm dân cư châu Á",
-  7:"Bài 7 · Các khu vực châu Á",
-  8:"Bài 8 · Thực hành kinh tế châu Á",
-  9:"Bài 9 · Vị trí, đặc điểm tự nhiên châu Phi"
-};
-var CHAP = function(b){ return b<=4 ? "Châu Âu" : (b<=8 ? "Châu Á" : "Châu Phi"); };
-var MODES = [
-  {id:"all",  ten:"Cả bộ 100 câu", sub:"Bài 1 – 9", f:function(q){return true;}},
-  {id:"au",   ten:"Châu Âu", sub:"Bài 1–4 · 42 câu", f:function(q){return q.bai<=4;}},
-  {id:"a",    ten:"Châu Á", sub:"Bài 5–8 · 46 câu", f:function(q){return q.bai>=5 && q.bai<=8;}},
-  {id:"phi",  ten:"Châu Phi", sub:"Bài 9 · 12 câu", f:function(q){return q.bai===9;}}
-];
-var state = {mode:"all", bai:null, shuffle:false, queue:[], idx:0, answers:{}, label:"Cả bộ 100 câu", done:false};
+<footer>Địa lí 7 · Châu Âu (Bài 1–4) · Châu Á (Bài 5–8) · Châu Phi (Bài 9)</footer>
 
-function el(tag, cls, text){
-  var e=document.createElement(tag);
-  if(cls) e.className=cls;
-  if(text!=null) e.textContent=text;
-  return e;
-}
-function shuffled(arr){
-  var a=arr.slice();
-  for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
-  return a;
-}
+<script>
+var DATA = [{"id": 1, "bai": 1, "cont": "Châu Âu", "q": "Nhóm biển và đại dương nào sau đây đều tiếp giáp với châu Âu?", "opts": ["Ấn Độ Dương, biển Đỏ, Địa Trung Hải, biển Bắc", "Đại Tây Dương, Bắc Băng Dương, Địa Trung Hải, biển Đen", "Thái Bình Dương, biển Ban-tích, biển Bắc, Địa Trung Hải", "Bắc Băng Dương, biển A-ráp, biển Đen, Đại Tây Dương"], "key": 1, "exp": "Châu Âu giáp Bắc Băng Dương ở phía bắc, Đại Tây Dương ở phía tây, Địa Trung Hải và biển Đen ở phía nam; Ấn Độ Dương, Thái Bình Dương, biển Đỏ, biển A-ráp không giáp châu Âu."}, {"id": 2, "bai": 1, "cont": "Châu Âu", "q": "Ba đồng bằng lớn tiêu biểu của châu Âu là những đồng bằng nào?", "opts": ["Ấn – Hằng, Hoa Bắc, Mê Công", "A-ma-dôn, La Pla-ta, Mi-xi-xi-pi", "Trung tâm Ô-xtrây-li-a, Đông Phi, Bắc Phi", "Bắc Âu, Đông Âu, trung và hạ lưu Đa-nuýp"], "key": 3, "exp": "Đồng bằng Bắc Âu, Đông Âu và trung, hạ lưu sông Đa-nuýp là các đồng bằng lớn của châu Âu."}, {"id": 3, "bai": 1, "cont": "Châu Âu", "q": "Các dãy núi già của châu Âu phân bố chủ yếu ở đâu và gồm những dãy nào?", "opts": ["Phía bắc, trung tâm và phía đông: Xcan-đi-na-vi, U-ran", "Phía nam châu lục: An-pơ, Pi-rê-nê, Các-pát, Ban-căng", "Ven Địa Trung Hải: An-pơ và dãy núi trên bán đảo I-bê-ric", "Quanh biển Ban-tích: chỉ có dãy Xcan-đi-na-vi thấp"], "key": 0, "exp": "Núi già Xcan-đi-na-vi ở phía bắc, U-ran ở phía đông; núi trẻ An-pơ, Pi-rê-nê, Các-pát tập trung ở phía nam."}, {"id": 4, "bai": 1, "cont": "Châu Âu", "q": "Nhận xét nào đúng về cảnh quan ở đới lạnh phía bắc châu Âu?", "opts": ["Rừng lá rộng xanh tốt quanh năm, nhiều thú ăn cỏ lớn", "Xa van rộng lớn với sư tử, ngựa vằn, hươu cao cổ", "Tuyết phủ gần như quanh năm, chủ yếu rêu, địa y, cây bụi", "Hoang mạc cát nóng khô, thực vật rất thưa thớt, nghèo nàn"], "key": 2, "exp": "Phía bắc châu Âu thuộc đới lạnh: tuyết phủ gần quanh năm, thực vật chủ yếu là rêu, địa y, cây bụi; động vật thích nghi với lạnh giá."}, {"id": 5, "bai": 1, "cont": "Châu Âu", "q": "Vì sao phía tây châu Âu ấm và mưa nhiều hơn phía đông cùng vĩ độ?", "opts": ["Vì phía tây nằm gần xích đạo hơn phía đông châu lục", "Nhờ Đại Tây Dương, dòng biển nóng và gió tây ôn đới", "Vì phía đông bị dãy An-pơ chắn hết hơi ẩm từ biển", "Nhờ gió mùa đông bắc thổi từ lục địa Á – Âu tới"], "key": 1, "exp": "Phía tây chịu ảnh hưởng của Đại Tây Dương, dòng biển nóng Bắc Đại Tây Dương và gió tây ôn đới nên ấm, ẩm; càng vào sâu phía đông càng lạnh, khô."}, {"id": 6, "bai": 1, "cont": "Châu Âu", "q": "Trạm khí tượng A có nhiệt độ trung bình năm 8,1 °C, lượng mưa 1 228 mm và mưa quanh năm. Trạm A thuộc kiểu khí hậu nào?", "opts": ["Ôn đới hải dương", "Ôn đới lục địa", "Cận nhiệt địa trung hải", "Cực và cận cực lạnh"], "key": 0, "exp": "Mưa nhiều, mưa quanh năm, nhiệt độ không quá cao là đặc trưng của khí hậu ôn đới hải dương ở phía tây châu Âu."}, {"id": 7, "bai": 1, "cont": "Châu Âu", "q": "Trạm B có mùa hạ nóng, khô; mùa đông ấm và mưa nhiều hơn mùa hạ. Trạm B thuộc kiểu khí hậu nào?", "opts": ["Ôn đới hải dương mưa quanh năm", "Ôn đới lục địa đông lạnh, khô", "Cực và cận cực lạnh, ít mưa", "Cận nhiệt địa trung hải"], "key": 3, "exp": "Hạ nóng khô, đông ấm có mưa là dấu hiệu của khí hậu cận nhiệt địa trung hải ở Nam Âu."}, {"id": 8, "bai": 2, "cont": "Châu Âu", "q": "Dân số châu Âu năm 1990 là 720,8 triệu người, năm 2020 là 747,6 triệu người. Trong 30 năm, dân số châu Âu tăng thêm bao nhiêu?", "opts": ["16,8 triệu người", "36,8 triệu người", "26,8 triệu người", "46,8 triệu người"], "key": 2, "exp": "747,6 − 720,8 = 26,8 triệu người."}, {"id": 9, "bai": 2, "cont": "Châu Âu", "q": "Gia tăng tự nhiên của châu Âu rất thấp, nhiều nước còn âm, nhưng dân số châu lục vẫn tăng chủ yếu nhờ yếu tố nào?", "opts": ["Nhập cư từ các châu lục khác tới", "Tỉ lệ sinh tăng mạnh trở lại", "Tuổi thọ giảm nên dân số trẻ hoá", "Di cư nội bộ giữa các nước EU"], "key": 0, "exp": "Dân số châu Âu tăng chủ yếu nhờ nhập cư, bù cho gia tăng tự nhiên rất thấp hoặc âm."}, {"id": 10, "bai": 2, "cont": "Châu Âu", "q": "Vì sao dòng di cư giữa các nước trong nội bộ châu Âu ngày càng tăng?", "opts": ["Khí hậu phía nam ấm hơn nên mọi người dồn về phía nam", "Chênh lệch mức sống, việc làm và tự do đi lại trong EU", "Các nước phía đông thiếu đất ở nên dân phải chuyển đi", "EU bắt buộc lao động luân chuyển giữa các nước thành viên"], "key": 3, "exp": "Chênh lệch mức sống, cơ hội việc làm giữa các nước cùng quyền tự do đi lại, cư trú trong EU làm di cư nội bộ tăng."}, {"id": 11, "bai": 2, "cont": "Châu Âu", "q": "Nguyên nhân chính giúp năng suất lao động ở châu Âu thuộc loại cao trên thế giới là gì?", "opts": ["Dân số đông nên nguồn lao động dồi dào, giá rẻ", "Lao động có trình độ, kĩ năng cao và công nghệ hiện đại", "Tài nguyên khoáng sản phong phú, dễ khai thác, chi phí thấp", "Thời gian làm việc dài hơn hẳn các châu lục khác"], "key": 1, "exp": "Châu Âu có lực lượng lao động trình độ học vấn, kĩ năng cao, ứng dụng công nghệ hiện đại nên năng suất lao động cao."}, {"id": 12, "bai": 3, "cont": "Châu Âu", "q": "Việc trồng và bảo vệ rừng ở châu Âu mang lại tác dụng kép nào?", "opts": ["Vừa lấy gỗ xuất khẩu, vừa mở rộng đất nông nghiệp", "Vừa chắn sóng biển, vừa nuôi trồng thuỷ sản ven bờ", "Giảm khí CO₂, bảo vệ đa dạng sinh học, giảm biến đổi khí hậu", "Tăng lượng mưa cho đồng bằng, giảm lũ ở hạ lưu sông"], "key": 2, "exp": "Rừng hấp thụ CO₂, bảo vệ đa dạng sinh học và góp phần giảm biến đổi khí hậu."}, {"id": 13, "bai": 3, "cont": "Châu Âu", "q": "Nhận định nào sau đây KHÔNG đúng về việc xử lí nước thải ở châu Âu trước khi xả ra môi trường?", "opts": ["Giúp bảo vệ nguồn nước sạch cho sinh hoạt, sản xuất", "Giúp bảo vệ hệ sinh thái dưới nước và ven bờ", "Giúp bảo vệ sức khoẻ con người khỏi bệnh tật", "Chỉ bảo vệ môi trường nước, không liên quan gì khác"], "key": 3, "exp": "Xử lí nước thải còn bảo vệ sức khoẻ con người và hệ sinh thái, không chỉ riêng môi trường nước."}, {"id": 14, "bai": 4, "cont": "Châu Âu", "q": "Năm 2020, GDP của EU đạt 15 276 tỉ USD, GDP toàn thế giới đạt 84 705,4 tỉ USD. GDP của EU chiếm khoảng bao nhiêu phần trăm GDP thế giới?", "opts": ["Khoảng 18,0 %", "Khoảng 8,0 %", "Khoảng 28,0 %", "Khoảng 38,0 %"], "key": 0, "exp": "15 276 : 84 705,4 × 100 ≈ 18,0 %. EU là một trong những trung tâm kinh tế lớn của thế giới, có 3 trong 7 nước thuộc nhóm G7."}, {"id": 15, "bai": 4, "cont": "Châu Âu", "q": "Thị trường chung của EU tạo thuận lợi lớn nhất nào cho các nước thành viên?", "opts": ["Mỗi nước tự đặt thuế quan riêng với hàng hoá của nhau", "Tự do lưu thông người, hàng hoá, dịch vụ và vốn", "Chỉ lưu thông tự do hàng nông sản, còn lại vẫn bị hạn chế", "Người dân chỉ được đi lại tự do trong nước mình"], "key": 1, "exp": "Trong thị trường chung EU, người, hàng hoá, dịch vụ và vốn được lưu thông tự do giữa các nước thành viên."}, {"id": 16, "bai": 5, "cont": "Châu Á", "q": "Sơn nguyên đồ sộ nhất châu Á, được gọi là “nóc nhà của thế giới”, là sơn nguyên nào?", "opts": ["Sơn nguyên I-ran ở phía tây châu Á", "Sơn nguyên Đê-can ở Nam Á", "Sơn nguyên Tây Tạng ở trung tâm châu Á", "Sơn nguyên Trung Xi-bia ở Bắc Á"], "key": 2, "exp": "Sơn nguyên Tây Tạng ở trung tâm châu Á là sơn nguyên đồ sộ nhất châu lục."}, {"id": 17, "bai": 5, "cont": "Châu Á", "q": "Dãy núi cao và đồ sộ nhất châu Á, nơi có đỉnh E-vơ-rét, là dãy núi nào?", "opts": ["Hi-ma-lay-a", "Thiên Sơn", "Côn Luân", "An-tai"], "key": 0, "exp": "Hi-ma-lay-a là dãy núi cao, đồ sộ nhất châu Á và thế giới."}, {"id": 18, "bai": 5, "cont": "Châu Á", "q": "Nhận định nào sau đây KHÔNG đúng về vị trí địa lí của châu Á?", "opts": ["Chủ yếu nằm ở bán cầu Bắc, một phần nhỏ ở bán cầu Nam", "Trải dài từ vùng cực Bắc xuống tới gần xích đạo", "Tiếp giáp Bắc Băng Dương, Thái Bình Dương, Ấn Độ Dương", "Đại bộ phận lãnh thổ nằm giữa hai đường chí tuyến"], "key": 3, "exp": "Châu Á trải dài từ cực Bắc tới gần xích đạo nên đại bộ phận không nằm giữa hai chí tuyến; nhận định này sai."}, {"id": 19, "bai": 5, "cont": "Châu Á", "q": "Đặc điểm nổi bật về khoáng sản của châu Á là gì?", "opts": ["Chỉ tập trung ở vùng Trung Á và Tây Nam Á", "Phân bố rộng khắp lãnh thổ, nhiều loại có trữ lượng lớn", "Rất nghèo khoáng sản, chủ yếu phải nhập khẩu từ châu Âu", "Chỉ có dầu mỏ và khí đốt, thiếu kim loại màu, kim loại đen"], "key": 1, "exp": "Khoáng sản châu Á phong phú, phân bố rộng khắp lãnh thổ, nhiều loại trữ lượng lớn như dầu mỏ, khí đốt, than, sắt."}, {"id": 20, "bai": 6, "cont": "Châu Á", "q": "Hiện nay, cơ cấu dân số châu Á đang chuyển biến theo xu hướng nào?", "opts": ["Ngày càng trẻ hoá nhờ tỉ lệ sinh tăng cao", "Giữ nguyên không đổi trong nhiều thập kỉ qua", "Già hoá dần, tỉ lệ người cao tuổi tăng lên", "Chỉ già hoá ở Đông Á, các khu vực khác trẻ hoá"], "key": 2, "exp": "Tỉ lệ sinh giảm, tuổi thọ tăng khiến dân số châu Á đang già hoá dần."}, {"id": 21, "bai": 6, "cont": "Châu Á", "q": "Tỉ lệ gia tăng dân số châu Á giảm đáng kể trong những thập kỉ gần đây chủ yếu nhờ đâu?", "opts": ["Chiến tranh và dịch bệnh làm dân số giảm mạnh", "Di cư ồ ạt sang châu Âu và châu Mỹ sinh sống", "Khí hậu khắc nghiệt khiến tỉ lệ tử vong tăng cao", "Chính sách dân số và kế hoạch hoá gia đình"], "key": 3, "exp": "Nhiều nước châu Á thực hiện chính sách dân số, kế hoạch hoá gia đình nên tỉ lệ gia tăng dân số giảm đáng kể."}, {"id": 22, "bai": 6, "cont": "Châu Á", "q": "Nhóm khu vực nào sau đây có dân cư tập trung rất đông ở châu Á?", "opts": ["Nam Á, Đông Nam Á và phía đông của Đông Á", "Bắc Á, Trung Á và phía tây của Đông Á", "Tây Nam Á, Bắc Á và vùng núi trung tâm châu Á", "Trung Á, Tây Nam Á và các đảo phía bắc châu Á"], "key": 0, "exp": "Dân cư châu Á tập trung đông ở Nam Á, Đông Nam Á và phía đông Đông Á, nơi có đồng bằng màu mỡ, khí hậu thuận lợi."}, {"id": 23, "bai": 8, "cont": "Châu Á", "q": "Ba hệ thống sông lớn của khu vực Nam Á là những sông nào?", "opts": ["Mê Công, Hồng Hà, Trường Giang", "Ấn, Hằng, Bra-ma-pút", "Ti-gơ-rơ, Ơ-phrát, I-ê-nít-xây", "Hoàng Hà, A-mua, Lê-na"], "key": 1, "exp": "Nam Á có các sông lớn Ấn, Hằng và Bra-ma-pút, bồi đắp đồng bằng Ấn – Hằng rộng lớn."}, {"id": 24, "bai": 8, "cont": "Châu Á", "q": "Thảm thực vật chủ yếu ở khu vực Nam Á là gì?", "opts": ["Rừng lá kim và thảo nguyên ôn đới lạnh", "Hoang mạc và bán hoang mạc khô cằn", "Rừng rậm xích đạo xanh quanh năm, rất ẩm", "Rừng nhiệt đới gió mùa và xa van"], "key": 3, "exp": "Nam Á có khí hậu nhiệt đới gió mùa nên thảm thực vật chủ yếu là rừng nhiệt đới gió mùa và xa van."}, {"id": 25, "bai": 8, "cont": "Châu Á", "q": "Dãy Hi-ma-lay-a có vai trò quan trọng nào đối với khí hậu Nam Á?", "opts": ["Chắn gió mùa đông bắc, làm Nam Á lạnh giá quanh năm", "Hút gió mùa tây nam, làm phía bắc dãy mưa nhiều hơn", "Chắn gió mùa tây nam, gây mưa lớn ở sườn phía nam dãy", "Ngăn hơi ẩm từ biển, khiến đồng bằng Hằng khô hạn"], "key": 2, "exp": "Hi-ma-lay-a chắn gió mùa tây nam từ biển thổi vào, gây mưa lớn ở sườn nam và đồng bằng phía nam dãy."}, {"id": 26, "bai": 8, "cont": "Châu Á", "q": "Khí hậu khu vực Bắc Á (Xi-bia) có đặc điểm nổi bật nào?", "opts": ["Lạnh giá khắc nghiệt, mùa đông rất lạnh và kéo dài", "Nóng ẩm quanh năm, mưa nhiều vào mùa hạ", "Khô nóng, ít mưa, nhiều hoang mạc cát rộng lớn", "Ấm áp, mưa quanh năm, mùa đông không lạnh"], "key": 0, "exp": "Bắc Á nằm ở vĩ độ cao nên khí hậu lạnh giá khắc nghiệt, mùa đông rất lạnh, kéo dài."}, {"id": 27, "bai": 8, "cont": "Châu Á", "q": "Nhóm biển nào sau đây đều tiếp giáp với khu vực Tây Nam Á?", "opts": ["Biển Ban-tích, biển Bắc, Địa Trung Hải, biển Đen", "Biển Hoa Đông, biển Hoa Nam, biển Nhật Bản, biển A-ráp", "Biển Ca-xpi, biển A-ran, biển Đỏ, Thái Bình Dương", "Biển Đen, Địa Trung Hải, Biển Đỏ, biển A-ráp"], "key": 3, "exp": "Tây Nam Á tiếp giáp biển Đen, Địa Trung Hải, Biển Đỏ và biển A-ráp."}, {"id": 28, "bai": 8, "cont": "Châu Á", "q": "Ghép nối nào đúng về cấu tạo lãnh thổ và ranh giới của Tây Nam Á?", "opts": ["Gồm bán đảo A-ráp, bán đảo Tiểu Á, đồng bằng Lưỡng Hà; ranh giới với châu Âu là dãy U-ran", "Gồm bán đảo A-ráp, bán đảo Tiểu Á, đồng bằng Lưỡng Hà; ranh giới với châu Âu là dãy Cáp-ca", "Gồm bán đảo Trung Ấn, bán đảo Ma-lay, đồng bằng Mê Công; ranh giới với châu Âu là dãy Cáp-ca", "Gồm bán đảo Triều Tiên, quần đảo Nhật Bản, đồng bằng Hoa Bắc; ranh giới với châu Âu là dãy U-ran"], "key": 1, "exp": "Tây Nam Á gồm bán đảo A-ráp, bán đảo Tiểu Á và đồng bằng Lưỡng Hà; dãy Cáp-ca là ranh giới với châu Âu."}, {"id": 29, "bai": 8, "cont": "Châu Á", "q": "Đông Á rộng khoảng 11,5 triệu km², phần đất liền chiếm hơn 96 % diện tích; phía tây là núi, sơn nguyên cao, phía đông là núi thấp và đồng bằng. Nhận định nào đúng với thông tin trên?", "opts": ["Phần hải đảo chiếm phần lớn diện tích Đông Á", "Phía tây Đông Á là rừng rậm nhiệt đới ẩm ướt", "Phần đất liền chiếm gần như toàn bộ diện tích Đông Á", "Đồng bằng tập trung chủ yếu ở phía tây Đông Á"], "key": 2, "exp": "Đất liền chiếm hơn 96 % diện tích Đông Á; đồng bằng ở phía đông, núi và sơn nguyên cao ở phía tây."}, {"id": 30, "bai": 7, "cont": "Châu Á", "q": "Đông Nam Á gồm 11 quốc gia. Nhóm nước nào sau đây đều thuộc Đông Nam Á?", "opts": ["Việt Nam, Lào, Cam-pu-chia, Thái Lan, Mi-an-ma", "Trung Quốc, Nhật Bản, Hàn Quốc, Việt Nam, Lào", "Ấn Độ, Pa-ki-xtan, Băng-la-đét, Thái Lan, Lào", "Việt Nam, Trung Quốc, Mông Cổ, Cam-pu-chia, Lào"], "key": 0, "exp": "Đông Nam Á có 11 quốc gia; Việt Nam thuộc phần bán đảo Trung Ấn cùng Lào, Cam-pu-chia, Thái Lan, Mi-an-ma. Trung Quốc, Nhật Bản thuộc Đông Á."}, {"id": 31, "bai": 9, "cont": "Châu Phi", "q": "Châu Phi nằm ở những bán cầu nào của Trái Đất?", "opts": ["Chỉ ở bán cầu Bắc và bán cầu Đông", "Cả bán cầu Bắc, Nam, Đông và Tây", "Chỉ ở bán cầu Nam và bán cầu Tây", "Chỉ ở bán cầu Bắc và bán cầu Tây"], "key": 1, "exp": "Xích đạo đi qua gần chính giữa châu Phi, kinh tuyến gốc cũng cắt qua nên châu Phi nằm ở cả bốn bán cầu."}, {"id": 32, "bai": 9, "cont": "Châu Phi", "q": "Hình dạng khối và đường bờ biển ít bị chia cắt ảnh hưởng thế nào tới thiên nhiên châu Phi?", "opts": ["Khiến khí hậu mát mẻ, mưa nhiều khắp châu lục", "Tạo nhiều vịnh, biển ăn sâu vào đất liền", "Thiên nhiên ít chịu ảnh hưởng của biển, khô hơn", "Giúp sông ngòi dày đặc, nhiều nước quanh năm"], "key": 2, "exp": "Bờ biển ít chia cắt, ít vịnh, đảo nên ảnh hưởng của biển vào sâu trong đất liền yếu, thiên nhiên châu Phi khô hơn."}, {"id": 33, "bai": 9, "cont": "Châu Phi", "q": "Kênh đào Xuy-ê ở đông bắc châu Phi nối hai vùng biển nào?", "opts": ["Địa Trung Hải với Đại Tây Dương", "Biển Đỏ với Ấn Độ Dương", "Biển Đen với Địa Trung Hải", "Biển Đỏ với Địa Trung Hải"], "key": 3, "exp": "Kênh Xuy-ê nối Biển Đỏ với Địa Trung Hải, rút ngắn đường biển từ châu Âu sang châu Á."}, {"id": 34, "bai": 9, "cont": "Châu Phi", "q": "Ghép nối nào đúng về độ cao trung bình và dạng địa hình chủ yếu của châu Phi?", "opts": ["Khoảng 250 m; chủ yếu là đồng bằng thấp ven biển", "Khoảng 750 m; chủ yếu là sơn nguyên và bồn địa", "Khoảng 1 500 m; chủ yếu là núi trẻ cao, đồ sộ", "Khoảng 750 m; chủ yếu là đồng bằng châu thổ sông"], "key": 1, "exp": "Địa hình châu Phi tương đối cao, trung bình khoảng 750 m, chủ yếu là sơn nguyên và bồn địa."}, {"id": 35, "bai": 9, "cont": "Châu Phi", "q": "Địa hình phía đông châu Phi khác phía tây và phía bắc ở điểm nào?", "opts": ["Thấp hơn hẳn, chủ yếu là đồng bằng ven biển rộng", "Bằng phẳng, ít núi, nhiều đồng bằng châu thổ lớn", "Được nâng lên mạnh, nhiều thung lũng sâu do đứt gãy", "Chủ yếu là hoang mạc cát, độ cao rất thấp"], "key": 2, "exp": "Phía đông châu Phi được nâng lên mạnh, có nhiều thung lũng sâu hình thành do đứt gãy Đông Phi."}, {"id": 36, "bai": 9, "cont": "Châu Phi", "q": "Hoang mạc Xa-ha-ra có đặc điểm nổi bật nào?", "opts": ["Ở Nam Phi, là hoang mạc lạnh lớn nhất thế giới", "Ở Đông Phi, mưa nhiều nên cây cối xanh tốt", "Ở Bắc Phi, là hoang mạc nóng lớn nhất thế giới", "Ở ven xích đạo, hình thành do rừng bị chặt phá"], "key": 2, "exp": "Xa-ha-ra ở Bắc Phi là hoang mạc nóng lớn nhất thế giới."}, {"id": 37, "bai": 9, "cont": "Châu Phi", "q": "Vì sao châu Phi là châu lục nóng, khô bậc nhất thế giới?", "opts": ["Vì nằm gần cực Bắc nên nhận nhiều bức xạ Mặt Trời", "Vì địa hình thấp nên không khí nóng không thoát ra được", "Vì có nhiều núi lửa hoạt động làm khí hậu nóng lên", "Nội chí tuyến, bờ biển ít chia cắt, dòng biển lạnh"], "key": 3, "exp": "Phần lớn châu Phi nằm giữa hai chí tuyến, bờ biển ít chia cắt, lại có dòng biển lạnh ven bờ nên nóng và khô."}, {"id": 38, "bai": 9, "cont": "Châu Phi", "q": "Các dòng biển lạnh Ca-na-ri, Ben-ghê-la, Xô-ma-li chảy ven bờ châu Phi gây tác động nào?", "opts": ["Làm mưa tăng mạnh, rừng rậm lan sát bờ biển", "Làm giảm mưa, hoang mạc lan ra sát bờ biển", "Làm khí hậu ven biển ấm, ẩm quanh năm", "Gây bão lớn thường xuyên ở vùng ven biển"], "key": 1, "exp": "Dòng biển lạnh làm không khí ven bờ khô, ít mưa, khiến hoang mạc lan sát ra biển."}, {"id": 39, "bai": 9, "cont": "Châu Phi", "q": "Môi trường xích đạo ở châu Phi, quanh bồn địa Công-gô, có đặc điểm nào?", "opts": ["Rừng rậm xanh quanh năm, mưa nhiều quanh năm", "Xa van cỏ cao, mưa theo mùa rõ rệt", "Hoang mạc cát, mưa rất ít, nắng nóng gay gắt", "Rừng lá cứng, mùa hạ khô, mùa đông có mưa"], "key": 0, "exp": "Vùng xích đạo châu Phi nóng ẩm, mưa nhiều quanh năm, phát triển rừng rậm xanh quanh năm."}, {"id": 40, "bai": 9, "cont": "Châu Phi", "q": "Nhóm động vật nào đặc trưng cho môi trường xa van nhiệt đới ở châu Phi?", "opts": ["Gấu trắng, hải cẩu, chim cánh cụt", "Hổ, voi châu Á, tê giác một sừng", "Lạc đà, cáo sa mạc, chuột nhảy", "Sư tử, ngựa vằn, hươu cao cổ"], "key": 3, "exp": "Xa van châu Phi nổi tiếng với sư tử, ngựa vằn, hươu cao cổ, linh dương và nhiều thú ăn cỏ, ăn thịt."}, {"id": 41, "bai": 9, "cont": "Châu Phi", "q": "Đới cận nhiệt ở châu Phi phân bố ở vị trí nào của châu lục?", "opts": ["Quanh đường xích đạo, giữa châu lục", "Rìa cực bắc và cực nam của châu lục", "Dọc bờ biển phía đông, gần biển Đỏ", "Ở trung tâm, quanh các bồn địa lớn"], "key": 1, "exp": "Đới cận nhiệt nằm ở rìa cực bắc và cực nam châu Phi, với rừng và cây bụi lá cứng."}, {"id": 42, "bai": 9, "cont": "Châu Phi", "q": "Vùng phía nam châu Phi, đặc biệt là Nam Phi, nổi bật với những khoáng sản nào?", "opts": ["Vàng và kim cương", "Dầu mỏ và khí đốt", "Than đá và quặng sắt", "Bô-xít và phốt-phát"], "key": 0, "exp": "Phía nam châu Phi giàu khoáng sản, Nam Phi nổi tiếng với vàng và kim cương."}, {"id": 43, "bai": 9, "cont": "Châu Phi", "q": "Châu Phi rộng khoảng 30,3 triệu km². So với các châu lục khác, diện tích châu Phi đứng thứ mấy?", "opts": ["Lớn nhất thế giới, hơn cả châu Á", "Lớn thứ hai, chỉ sau châu Á", "Lớn thứ ba, sau châu Á và châu Mỹ", "Lớn thứ tư, sau châu Á, châu Mỹ, châu Âu"], "key": 2, "exp": "Châu Phi rộng khoảng 30,3 triệu km², lớn thứ ba thế giới sau châu Á và châu Mỹ."}, {"id": 44, "bai": 9, "cont": "Châu Phi", "q": "Nhóm sông nào sau đây đều thuộc châu Phi và có chế độ nước phụ thuộc vào mưa theo mùa?", "opts": ["Mê Công, Hằng, Von-ga", "Công-gô, Ni-giê, Dăm-be-di", "Trường Giang, Hoàng Hà, A-mua", "Đa-nuýp, Rai-nơ, Von-ga"], "key": 1, "exp": "Công-gô, Ni-giê, Dăm-be-di là các sông lớn của châu Phi; Mê Công, Hằng thuộc châu Á, Von-ga, Đa-nuýp thuộc châu Âu."}, {"id": 45, "bai": 9, "cont": "Châu Phi", "q": "Nhận định nào sau đây KHÔNG đúng về châu Phi?", "opts": ["Bờ biển bị cắt xẻ mạnh, có nhiều đảo và bán đảo lớn", "Xích đạo đi qua gần chính giữa châu lục", "Địa hình chủ yếu là sơn nguyên và bồn địa", "Khí hậu nóng, khô, nhiều hoang mạc lớn"], "key": 0, "exp": "Bờ biển châu Phi ít bị chia cắt, ít đảo, bán đảo lớn; nhận định này không đúng."}];
+var LETTERS = ["A","B","C","D"];
+var MODES = [
+  {id:"all", ten:"Cả bộ", sub:"45 câu", f:function(q){return true;}},
+  {id:"eu", ten:"Châu Âu", sub:"15 câu · Bài 1–4", f:function(q){return q.cont==="Châu Âu";}},
+  {id:"as", ten:"Châu Á", sub:"15 câu · Bài 5–8", f:function(q){return q.cont==="Châu Á";}},
+  {id:"af", ten:"Châu Phi", sub:"15 câu · Bài 9", f:function(q){return q.cont==="Châu Phi";}}
+];
+var state = {mode:"all", bai:null, queue:[], idx:0, answers:{}, label:"Cả bộ 45 câu", done:false};
+
+function el(tag, cls, text){var e=document.createElement(tag); if(cls)e.className=cls; if(text!=null)e.textContent=text; return e;}
 
 function buildControls(){
-  var row=document.getElementById("modeRow");
+  var modes=document.getElementById("modes"); modes.innerHTML="";
   MODES.forEach(function(m){
-    var b=el("button","mode-btn"); b.type="button"; b.dataset.mode=m.id;
-    b.appendChild(document.createTextNode(m.ten));
+    var b=el("button","mode-btn"+(state.mode===m.id&&!state.bai?" active":""));
+    b.type="button"; b.appendChild(document.createTextNode(m.ten));
     b.appendChild(el("small",null,m.sub));
-    b.addEventListener("click",function(){ startRound(m.id,null); });
-    row.appendChild(b);
+    b.addEventListener("click",function(){start(m.id,null);});
+    modes.appendChild(b);
   });
-  var brow=document.getElementById("baiRow");
+  var row=document.getElementById("baiRow");
+  row.querySelectorAll(".bai-btn").forEach(function(n){n.remove();});
   for(var n=1;n<=9;n++){
     (function(n){
       var c=DATA.filter(function(q){return q.bai===n;}).length;
-      var b=el("button","bai-btn"); b.type="button"; b.dataset.bai=n;
+      var b=el("button","bai-btn"+(state.bai===n?" active":""));
+      b.type="button";
       b.appendChild(document.createTextNode("Bài "+n+" "));
       b.appendChild(el("span",null,"("+c+")"));
-      b.addEventListener("click",function(){ startRound(null,n); });
-      brow.appendChild(b);
+      b.addEventListener("click",function(){start(null,n);});
+      row.appendChild(b);
     })(n);
   }
-  var s=el("button","shuffle-btn","Trộn thứ tự câu: tắt");
-  s.type="button"; s.id="shuffleBtn";
-  s.addEventListener("click",function(){
-    state.shuffle=!state.shuffle;
-    s.classList.toggle("on",state.shuffle);
-    s.textContent="Trộn thứ tự câu: "+(state.shuffle?"bật":"tắt");
-    startRound(state.mode,state.bai);
-  });
-  brow.appendChild(s);
 }
 
-function startRound(mode,bai,customQueue,customLabel){
-  if(customQueue){
-    state.queue=customQueue; state.label=customLabel;
-  }else{
-    state.mode=mode; state.bai=bai;
-    var list;
-    if(bai){ list=DATA.filter(function(q){return q.bai===bai;}); state.label=BAI_TEN[bai]; }
-    else{
-      var m=MODES.filter(function(x){return x.id===mode;})[0] || MODES[0];
-      state.mode=m.id; list=DATA.filter(m.f); state.label=m.ten+" · "+m.sub;
-    }
-    state.queue = state.shuffle ? shuffled(list) : list;
+function start(mode,bai){
+  var list;
+  if(bai){ list=DATA.filter(function(q){return q.bai===bai;}); state.label="Bài "+bai+" · "+list.length+" câu"; state.bai=bai; }
+  else{
+    var m=MODES.filter(function(x){return x.id===mode;})[0];
+    state.mode=m.id; state.bai=null; list=DATA.filter(m.f);
+    state.label=m.ten+" · "+m.sub;
   }
+  state.queue=list.slice(); state.idx=0; state.answers={}; state.done=false;
+  buildControls(); render();
+}
+
+function startWrong(wrongIds){
+  state.queue=DATA.filter(function(q){return wrongIds.indexOf(q.id)>=0;});
   state.idx=0; state.answers={}; state.done=false;
-  document.querySelectorAll(".mode-btn").forEach(function(b){
-    b.classList.toggle("active", !state.bai && !customQueue && b.dataset.mode===state.mode);
-  });
-  document.querySelectorAll(".bai-btn").forEach(function(b){
-    b.classList.toggle("active", !customQueue && Number(b.dataset.bai)===state.bai);
-  });
-  document.getElementById("roundLabel").textContent=state.label;
-  render();
+  state.label="Làm lại câu sai · "+state.queue.length+" câu";
+  buildControls(); render();
 }
 
 function counts(){
   var ok=0,bad=0;
   state.queue.forEach(function(q){
-    var a=state.answers[q.id];
-    if(a!=null){ if(a===q.key) ok++; else bad++; }
+    if(state.answers[q.id]!=null){ if(state.answers[q.id]===q.key)ok++; else bad++; }
   });
-  return {ok:ok,bad:bad,left:state.queue.length-ok-bad};
+  return {ok:ok,bad:bad,done:ok+bad};
 }
 
-function renderSidebar(){
+function renderStats(){
   var c=counts(), total=state.queue.length;
-  document.getElementById("nOk").textContent=c.ok;
-  document.getElementById("nBad").textContent=c.bad;
-  document.getElementById("nLeft").textContent=c.left;
-  var done=c.ok+c.bad, pct=total?Math.round(done/total*100):0;
+  document.getElementById("statLabel").textContent=state.label;
+  document.getElementById("statOk").textContent="Đúng: "+c.ok;
+  document.getElementById("statBad").textContent="Sai: "+c.bad;
+  document.getElementById("statDone").textContent="Đã làm: "+c.done+"/"+total;
+  var pct=total?Math.round(c.done/total*100):0;
   document.getElementById("barFill").style.width=pct+"%";
-  document.getElementById("barBox").setAttribute("aria-valuenow",pct);
-  document.getElementById("barText").textContent="Đã làm "+done+"/"+total+" câu";
-  document.getElementById("barPct").textContent=pct+"%";
-  var g=document.getElementById("qGrid"); g.innerHTML="";
-  state.queue.forEach(function(q,i){
-    var b=el("button",null,String(i+1)); b.type="button";
-    b.setAttribute("aria-label","Câu "+(i+1)+", "+BAI_TEN[q.bai]);
-    var a=state.answers[q.id];
-    if(a!=null) b.className = a===q.key ? "ok" : "bad";
-    if(!state.done && i===state.idx) b.classList.add("cur");
-    b.addEventListener("click",function(){ state.done=false; state.idx=i; render(); scrollStage(); });
-    g.appendChild(b);
-  });
-}
-
-function scrollStage(){
-  var s=document.getElementById("stage");
-  if(window.innerWidth<=840) s.scrollIntoView({behavior:"smooth",block:"start"});
+  document.getElementById("barWrap").setAttribute("aria-valuenow",pct);
 }
 
 function render(){
-  renderSidebar();
-  var stage=document.getElementById("stage");
-  stage.innerHTML="";
-  if(state.done){ renderResult(stage); return; }
-  var q=state.queue[state.idx], total=state.queue.length;
-  var card=el("div","qcard");
+  renderStats();
+  var card=document.getElementById("quizCard"); card.innerHTML="";
+  if(state.done){ renderResult(card); return; }
+  var q=state.queue[state.idx];
   var meta=el("div","qmeta");
-  meta.appendChild(el("span","tag chap",CHAP(q.bai)));
-  meta.appendChild(el("span","tag",BAI_TEN[q.bai]));
-  meta.appendChild(el("span","qcount","Câu "+(state.idx+1)+"/"+total));
+  meta.appendChild(el("span","tag cont",q.cont));
+  meta.appendChild(el("span","tag","Bài "+q.bai));
+  meta.appendChild(el("span","qnum","Câu "+(state.idx+1)+"/"+state.queue.length));
   card.appendChild(meta);
   card.appendChild(el("p","qtext",q.q));
 
@@ -356,13 +258,12 @@ function render(){
   var opts=el("div","opts");
   q.opts.forEach(function(text,i){
     var b=el("button","opt"); b.type="button";
-    b.appendChild(el("span","letter","ABCD"[i]));
+    b.appendChild(el("span","letter",LETTERS[i]));
     b.appendChild(el("span",null,text));
     if(chosen!=null){
       b.disabled=true;
-      if(i===q.key) b.classList.add("correct");
-      else if(i===chosen) b.classList.add("wrong");
-      else b.classList.add("dim");
+      if(i===q.key)b.classList.add("correct");
+      else if(i===chosen)b.classList.add("wrong");
     }else{
       b.addEventListener("click",function(){
         state.answers[q.id]=i; render();
@@ -373,95 +274,68 @@ function render(){
   card.appendChild(opts);
 
   if(chosen!=null){
-    var ok = chosen===q.key;
-    var fb=el("div","feedback show "+(ok?"ok":"bad"));
-    fb.appendChild(el("p","verdict", ok ? "Đúng rồi!" : "Chưa đúng. Đáp án đúng là "+"ABCD"[q.key]+"."));
-    fb.appendChild(el("p",null,q.exp));
+    var right=chosen===q.key;
+    var fb=el("div","feedback show "+(right?"ok":"bad"));
+    fb.appendChild(el("b","head",right?"Đúng rồi!":"Chưa đúng. Đáp án đúng là "+LETTERS[q.key]+"."));
+    fb.appendChild(document.createTextNode(q.exp));
     card.appendChild(fb);
   }
 
-  var nav=el("div","qnav-btns");
-  var prev=el("button","btn","← Câu trước"); prev.type="button";
-  prev.disabled = state.idx===0;
-  prev.addEventListener("click",function(){ state.idx--; render(); });
+  var nav=el("div","nav");
+  var prev=el("button","btn ghost","← Câu trước"); prev.type="button";
+  prev.disabled=state.idx===0;
+  prev.addEventListener("click",function(){state.idx--;render();});
   nav.appendChild(prev);
-
-  var c=counts();
-  var isLast = state.idx===total-1;
-  var next;
-  if(isLast && c.left===0){
-    next=el("button","btn gold","Xem kết quả →"); next.type="button";
-    next.addEventListener("click",function(){ state.done=true; render(); scrollStage(); });
-  }else if(isLast && c.left===1 && chosen==null){
-    next=el("button","btn primary","Câu cuối cùng"); next.type="button"; next.disabled=true;
-  }else if(isLast){
-    next=el("button","btn primary","Tới câu chưa làm →"); next.type="button";
-    next.addEventListener("click",function(){
-      for(var i=0;i<total;i++){ if(state.answers[state.queue[i].id]==null){ state.idx=i; break; } }
-      render();
-    });
-  }else{
-    next=el("button","btn primary","Câu tiếp theo →"); next.type="button";
-    next.addEventListener("click",function(){ state.idx++; render(); });
-  }
+  var last=state.idx===state.queue.length-1;
+  var next=el("button","btn",last?"Xem kết quả":"Câu tiếp theo →"); next.type="button";
+  next.disabled=chosen==null;
+  next.addEventListener("click",function(){
+    if(last){state.done=true;render();}
+    else{state.idx++;render();}
+    document.getElementById("quizCard").scrollIntoView({behavior:"smooth",block:"start"});
+  });
   nav.appendChild(next);
   card.appendChild(nav);
-  if(c.left===0 && !isLast){
-    var fin=el("button","btn gold","Đã làm đủ "+total+" câu — xem kết quả"); fin.type="button";
-    fin.style.marginTop="12px"; fin.style.width="100%";
-    fin.addEventListener("click",function(){ state.done=true; render(); scrollStage(); });
-    card.appendChild(fin);
-  }
-  stage.appendChild(card);
 }
 
-function renderResult(stage){
+function renderResult(card){
   var c=counts(), total=state.queue.length;
-  var card=el("div","qcard");
-  card.appendChild(el("span","tag chap",state.label));
-  card.appendChild(el("div","result-score",c.ok+"/"+total+" câu đúng"));
   var pct=total?Math.round(c.ok/total*100):0;
-  var msg = c.bad===0 ? "Trọn vẹn, không sai câu nào. Em đã nắm chắc phần này rồi."
-    : pct>=80 ? "Rất tốt. Xem lại mấy câu sai bên dưới là gần như chắc chắn."
-    : pct>=60 ? "Khá rồi, nhưng còn một số ý cần nhớ lại. Làm lại các câu sai nhé."
-    : "Chưa vững lắm. Đọc kĩ lời giải thích của từng câu sai rồi làm lại một lượt.";
-  card.appendChild(el("p","result-sub","Đạt "+pct+"%. "+msg));
-
-  var wrongs=state.queue.filter(function(q){ var a=state.answers[q.id]; return a!=null && a!==q.key; });
-  var nav=el("div","qnav-btns"); nav.style.marginTop="0";
-  if(wrongs.length){
-    var redo=el("button","btn gold","Làm lại "+wrongs.length+" câu sai"); redo.type="button";
-    redo.addEventListener("click",function(){
-      startRound(state.mode,state.bai, state.shuffle?shuffled(wrongs):wrongs, "Làm lại câu sai · "+wrongs.length+" câu");
-      scrollStage();
-    });
+  var box=el("div","result");
+  box.appendChild(el("p",null,state.label));
+  box.appendChild(el("div","big",c.ok+"/"+total+" câu đúng"));
+  box.appendChild(el("p",null,"Đạt "+pct+"% · Sai "+c.bad+" câu"+(c.bad===0?". Làm rất tốt!":". Xem lại các câu sai ở dưới rồi làm lại nhé.")));
+  var nav=el("div","nav"); nav.style.justifyContent="center";
+  var wrong=state.queue.filter(function(q){return state.answers[q.id]!=null&&state.answers[q.id]!==q.key;});
+  if(wrong.length){
+    var redo=el("button","btn","Làm lại "+wrong.length+" câu sai"); redo.type="button";
+    redo.addEventListener("click",function(){startWrong(wrong.map(function(q){return q.id;}));});
     nav.appendChild(redo);
   }
-  var again=el("button","btn","Làm lại từ đầu"); again.type="button";
-  again.addEventListener("click",function(){ startRound(state.mode,state.bai); scrollStage(); });
+  var again=el("button","btn ghost","Làm lại từ đầu"); again.type="button";
+  again.addEventListener("click",function(){
+    if(state.bai)start(null,state.bai); else start(state.mode,null);
+  });
   nav.appendChild(again);
-  card.appendChild(nav);
+  box.appendChild(nav);
+  card.appendChild(box);
 
-  if(wrongs.length){
-    var h=el("h2",null,"Các câu em làm sai");
-    h.style.cssText="font-size:1.05rem;margin:26px 0 0";
-    card.appendChild(h);
-    wrongs.forEach(function(q){
-      var d=el("div","wrong-item");
-      d.appendChild(el("span","tag",BAI_TEN[q.bai]));
-      d.appendChild(el("p","wq",q.q));
-      d.appendChild(el("p","your","Em chọn "+"ABCD"[state.answers[q.id]]+". "+q.opts[state.answers[q.id]]));
-      d.appendChild(el("p","right","Đáp án đúng "+"ABCD"[q.key]+". "+q.opts[q.key]));
-      d.appendChild(el("p","why",q.exp));
-      card.appendChild(d);
+  if(wrong.length){
+    var wl=el("div","wrong-list");
+    wl.appendChild(el("h3",null,"Danh sách câu sai ("+wrong.length+")"));
+    wrong.forEach(function(q){
+      var item=el("div","wrong-item");
+      item.appendChild(el("p","wq","Câu "+q.id+" · "+q.cont+" · Bài "+q.bai+": "+q.q));
+      item.appendChild(el("p","yours","Em chọn: "+LETTERS[state.answers[q.id]]+". "+q.opts[state.answers[q.id]]));
+      item.appendChild(el("p","right","Đáp án đúng: "+LETTERS[q.key]+". "+q.opts[q.key]));
+      item.appendChild(el("p","exp",q.exp));
+      wl.appendChild(item);
     });
+    card.appendChild(wl);
   }
-  stage.appendChild(card);
 }
 
-buildControls();
-if(window.innerWidth>840) document.getElementById("qnavDetails").open=true;
-startRound("all",null);
+start("all",null);
 </script>
 </body>
 </html>
